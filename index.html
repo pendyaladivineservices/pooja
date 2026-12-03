@@ -9,6 +9,11 @@
 
 <style>
 
+/* Respect the hidden attribute for the staged Karthika pricing flow. */
+.karthika-actions [hidden]{
+    display:none !important;
+}
+
 html{
     scroll-behavior:smooth;
 }
@@ -51,6 +56,28 @@ header{
 .title-sub{
     font-size:18px;
     margin-top:5px;
+}
+
+.language-switcher{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+    padding:8px 14px;
+    background:#fff5e6;
+}
+.language-switcher button{
+    border:1px solid #ff6600;
+    background:white;
+    color:#ff6600;
+    border-radius:18px;
+    padding:6px 13px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.language-switcher button.active{
+    background:#ff6600;
+    color:white;
 }
 
 .menu{
@@ -226,7 +253,84 @@ header{
 }
 
 
-.karthika-week{padding:17px 10px;margin:20px auto}.karthika-card .desc{min-height:0}
+/* Compact, wide layout for the single active Karthika Masa pooja */
+.karthika-week{
+    padding:17px 10px;
+    margin:20px auto;
+}
+.karthika-card{
+    width:100%;
+    min-width:0;
+    max-width:none;
+    box-sizing:border-box;
+    display:grid;
+    grid-template-columns:190px minmax(0,1fr);
+    align-items:center;
+    gap:22px;
+    padding:20px;
+    text-align:left;
+}
+.karthika-card .karthika-image{
+    width:100%;
+    max-width:180px;
+    height:auto;
+    margin:0 auto;
+    object-fit:contain;
+}
+.karthika-card .card-content{min-width:0}
+.karthika-card h3{
+    color:#8B0000;
+    font-size:20px;
+    line-height:1.35;
+    margin:0 0 8px;
+}
+.karthika-card .desc{min-height:0;margin:5px 0}
+.karthika-card .karthika-meta{font-size:13px;color:#555;margin:8px 0 12px}
+.karthika-options{
+    display:flex;
+    align-items:center;
+    flex-wrap:nowrap;
+    gap:14px;
+    margin:14px 0 12px;
+}
+.karthika-options label{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    white-space:nowrap;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.karthika-options input{accent-color:#ff6600}
+.karthika-actions{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:10px;
+}
+.karthika-actions .btn{width:auto;min-width:175px}
+.karthika-price{
+    color:#cc0000;
+    font-size:23px;
+    font-weight:bold;
+    margin:0 8px 0 0;
+}
+@media(max-width:600px){
+    .karthika-card{
+        grid-template-columns:1fr;
+        gap:10px;
+        padding:15px;
+        text-align:center;
+    }
+    .karthika-card .karthika-image{max-width:125px}
+    .karthika-card h3{font-size:17px}
+    .karthika-options{justify-content:center;gap:12px}
+    .karthika-options label{font-size:13px}
+    .karthika-actions{justify-content:center}
+    .karthika-actions .btn{min-width:140px;flex:1}
+}
 
 </style>
 
@@ -256,22 +360,26 @@ DIVINE SERVICES
 
 </header>
 
+<div class="language-switcher" aria-label="Language selection">
+  <button type="button" id="langEnglish" class="active" onclick="setLanguage('en')">English</button>
+  <button type="button" id="langTelugu" onclick="setLanguage('te')">తెలుగు</button>
+</div>
 
 <div class="menu">
 
-<a href="#poojas">
+<a href="#poojas" data-i18n="navPoojas">
 Poojas
 </a>
 
-<a href="astrology.html">
+<a href="astrology.html" data-i18n="navAstrology">
 Astrology
 </a>
 
-<a href="muhurthas.html">
+<a href="muhurthas.html" data-i18n="navMuhurthas">
 Muhurthas
 </a>
 
-<a href="products.html">
+<a href="products.html" data-i18n="navProducts">
 Products
 </a>
 
@@ -287,7 +395,7 @@ Products
 
 <div id="poojas" class="section-card">
 
-<h2 class="section-title">
+<h2 class="section-title" data-i18n="poojaServices">
 Pooja Services
 </h2>
 
@@ -462,69 +570,37 @@ Pooja Services
  -->
 
 <!-- =====================================================
-     Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam
+     Karthika Masa Shivaratri – Rudrabhishekam
 ===================================================== -->
-<div class="slider-wrapper">
-  <h2 class="section-title">Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam</h2>
-  <div class="slider">
-    
-<div class="service-card">
-  <div class="card-content">
-    <h3>Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam (Single)</h3>
-    <p class="desc">
-      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
-    </p>
-    <p class="desc">
-      <b>Date:</b> 07/12/2026
-    </p>
-    <div class="price">₹801</div>
-  </div>
-  <div class="card-footer">
-    <img src="Images/poojas/sivabhi.png">
-    <button class="btn" onclick="openPoojaPopup(this,'Single','Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam','POOJA_007')">
-      Book
-    </button>
-  </div>
-</div>
+<div class="slider-wrapper karthika-week">
+  <h2 class="section-title" data-i18n="karthikaTitle">Karthika Masa Shivaratri – Rudrabhishekam</h2>
 
-<div class="service-card">
-  <div class="card-content">
-    <h3>Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam (Couple)</h3>
-    <p class="desc">
-      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
-    </p>
-    <p class="desc">
-      <b>Date:</b> 07/12/2026
-    </p>
-    <div class="price">₹1116</div>
-  </div>
-  <div class="card-footer">
-    <img src="Images/poojas/sivabhi.png">
-    <button class="btn" onclick="openPoojaPopup(this,'Couple','Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam','POOJA_007')">
-      Book
-    </button>
-  </div>
-</div>
+  <div class="service-card karthika-card">
+    <img class="karthika-image" src="Images/poojas/sivabhi.png" alt="Rudrabhishekam">
 
-<div class="service-card">
-  <div class="card-content">
-    <h3>Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam (Family)</h3>
-    <p class="desc">
-      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
-    </p>
-    <p class="desc">
-      <b>Date:</b> 07/12/2026
-    </p>
-    <div class="price">₹1401</div>
-  </div>
-  <div class="card-footer">
-    <img src="Images/poojas/sivabhi.png">
-    <button class="btn" onclick="openPoojaPopup(this,'Family','Fourth Karthika Somavaram / Karthika Masa Shivaratri – Rudrabhishekam','POOJA_007')">
-      Book
-    </button>
-  </div>
-</div>
+    <div class="card-content">
+      <p class="desc" data-i18n="karthikaDescription">
+        Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
+      </p>
+      <p class="karthika-meta"><b data-i18n="fourthSomavaram">4th Karthika Somavaram</b> | <b data-i18n="dateLabel">Date:</b> 07/12/2026</p>
 
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category" data-i18n-aria="selectCategory">
+        <label><input type="radio" name="karthikaType" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="karthikaType" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="karthikaType" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+
+      <div class="karthika-actions">
+        <button class="btn" id="karthikaViewPriceButton" type="button" onclick="showKarthikaPrice()">
+          <span data-i18n="viewPrice">View Price</span>
+        </button>
+        <span id="karthikaPrice" class="price karthika-price" hidden aria-live="polite"></span>
+        <button class="btn" id="karthikaBookButton" type="button"
+          data-pooja-id="POOJA_007" onclick="openSelectedKarthikaBooking(this)" hidden>
+          <span data-i18n="bookNow">Book Now</span>
+        </button>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -564,13 +640,15 @@ max-height:90vh;
 overflow:auto;
 ">
 
-<h3 id="popupTitle">
+<h3 id="popupTitle" data-i18n="bookPooja">
 Book Pooja
 </h3>
 
+<div id="bookingPriceSummary" style="display:none;color:#cc0000;font-size:20px;font-weight:bold;margin:8px 0 14px;text-align:center;">
+</div>
 
 <input
-id="gothram"
+id="gothram" data-i18n-placeholder="gothram"
 placeholder="Gothram"
 style="
 width:100%;
@@ -580,7 +658,7 @@ margin:6px 0;
 
 
 <input
-id="name1"
+id="name1" data-i18n-placeholder="name1"
 placeholder="Name 1"
 style="
 width:100%;
@@ -590,7 +668,7 @@ margin:6px 0;
 
 
 <input
-id="name2"
+id="name2" data-i18n-placeholder="name2"
 placeholder="Name 2 (Optional)"
 style="
 width:100%;
@@ -601,7 +679,7 @@ display:none;
 
 
 <input
-id="name3"
+id="name3" data-i18n-placeholder="name3"
 placeholder="Name 3 (Optional)"
 style="
 width:100%;
@@ -612,7 +690,7 @@ display:none;
 
 
 <input
-id="name4"
+id="name4" data-i18n-placeholder="name4"
 placeholder="Name 4 (Optional)"
 style="
 width:100%;
@@ -623,7 +701,7 @@ display:none;
 
 
 <input
-id="name5"
+id="name5" data-i18n-placeholder="name5"
 placeholder="Name 5 (Optional)"
 style="
 width:100%;
@@ -643,13 +721,13 @@ margin:8px 0 3px;
 text-align:left;
 ">
 
-Wish / Sankalpam (సంకల్పం / మీ కోరిక)
+<span data-i18n="wishLabel">Wish / Sankalpam (సంకల్పం / మీ కోరిక)</span>
 
 </label>
 
 
 <textarea
-id="wish"
+id="wish" data-i18n-placeholder="wish"
 placeholder="Your Wish / Sankalpam"
 style="
 width:100%;
@@ -667,13 +745,13 @@ margin-bottom:6px;
 text-align:left;
 ">
 
-You can edit, replace, or add to this Sankalpam.
+<span data-i18n="sankalpamHint">You can edit, replace, or add to this Sankalpam.</span>
 
 </div>
 
 
 <input
-id="phone"
+id="phone" data-i18n-placeholder="phone"
 placeholder="Phone Number"
 style="
 width:100%;
@@ -683,7 +761,7 @@ margin:6px 0;
 
 
 <input
-id="email"
+id="email" data-i18n-placeholder="email"
 placeholder="Email ID"
 style="
 width:100%;
@@ -696,7 +774,7 @@ margin:6px 0;
 class="btn"
 onclick="submitPoojaBooking()">
 
-Proceed to Payment
+<span data-i18n="proceedPayment">Proceed to Payment</span>
 
 </button>
 
@@ -709,7 +787,7 @@ margin-top:10px;
 "
 onclick="closePoojaPopup()">
 
-Cancel
+<span data-i18n="cancel">Cancel</span>
 
 </button>
 
@@ -720,6 +798,68 @@ Cancel
 
 <script>
 
+let currentLanguage = "en";
+
+const languageText = {
+  en: {
+    navPoojas:"Poojas", navAstrology:"Astrology", navMuhurthas:"Muhurthas", navProducts:"Products",
+    poojaServices:"Pooja Services", karthikaTitle:"Karthika Masa Shivaratri – Rudrabhishekam",
+    karthikaDescription:"Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    fourthSomavaram:"4th Karthika Somavaram", dateLabel:"Date:", selectCategory:"Select pooja category",
+    single:"Single", couple:"Couple", family:"Family", viewPrice:"View Price", bookNow:"Book Now",
+    bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
+    name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
+    wish:"Your Wish / Sankalpam", wishLabel:"Wish / Sankalpam (సంకల్పం / మీ కోరిక)",
+    sankalpamHint:"You can edit, replace, or add to this Sankalpam.", phone:"Phone Number", email:"Email ID",
+    proceedPayment:"Proceed to Payment", cancel:"Cancel"
+  },
+  te: {
+    navPoojas:"పూజలు", navAstrology:"జ్యోతిష్యం", navMuhurthas:"ముహూర్తాలు", navProducts:"ఉత్పత్తులు",
+    poojaServices:"పూజా సేవలు", karthikaTitle:"కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం",
+    karthikaDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో రుద్రాభిషేకం నిర్వహించబడుతుంది.",
+    fourthSomavaram:"4వ కార్తీక సోమవారం", dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
+    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", viewPrice:"ధర చూడండి", bookNow:"బుక్ చేయండి",
+    bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
+    name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
+    wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"ఈ సంకల్పాన్ని మార్చవచ్చు, భర్తీ చేయవచ్చు లేదా అదనంగా చేర్చవచ్చు.",
+    phone:"ఫోన్ నంబర్", email:"ఈమెయిల్ ఐడీ", proceedPayment:"చెల్లింపుకు కొనసాగండి", cancel:"రద్దు చేయండి"
+  }
+};
+
+function setLanguage(language){
+  currentLanguage = language === "te" ? "te" : "en";
+  const words = languageText[currentLanguage];
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.getAttribute("data-i18n");
+    if(words[key]) element.textContent = words[key];
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+    const key = element.getAttribute("data-i18n-placeholder");
+    if(words[key]) element.placeholder = words[key];
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach(element => {
+    const key = element.getAttribute("data-i18n-aria");
+    if(words[key]) element.setAttribute("aria-label", words[key]);
+  });
+  document.getElementById("langEnglish").classList.toggle("active", currentLanguage === "en");
+  document.getElementById("langTelugu").classList.toggle("active", currentLanguage === "te");
+  try { localStorage.setItem("pendyalaPoojaLanguage", currentLanguage); } catch(e) {}
+  const priceSummary = document.getElementById("bookingPriceSummary");
+  if(priceSummary && priceSummary.style.display !== "none" && selectedPrice){
+    priceSummary.textContent = (currentLanguage === "te" ? "ఎంచుకున్న ధర: ₹" : "Selected Price: ₹") + selectedPrice;
+  }
+  if(document.getElementById("poojaPopup").style.display === "flex" && selectedPoojaId === "POOJA_007"){
+    const title = currentLanguage === "te" ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం" : selectedPoojaName;
+    const type = currentLanguage === "te" ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[selectedPoojaType]) : selectedPoojaType;
+    document.getElementById("popupTitle").textContent = title + " - " + type;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function(){
+  let savedLanguage = "en";
+  try { savedLanguage = localStorage.getItem("pendyalaPoojaLanguage") || "en"; } catch(e) {}
+  setLanguage(savedLanguage);
+});
 
 function scrollSlider(btn, dir){
 
@@ -1159,6 +1299,70 @@ function showBookingClosedMessage(
 
 
 /* =====================================================
+   KARTHIKA SINGLE-CARD PRICING
+===================================================== */
+
+function getSelectedKarthikaType(){
+    const selected = document.querySelector('input[name="karthikaType"]:checked');
+    return selected ? selected.value : "Single";
+}
+
+function getKarthikaPrice(type){
+    const prices = {
+        "Single": "801",
+        "Couple": "1116",
+        "Family": "1401"
+    };
+    return prices[type] || "801";
+}
+
+function showKarthikaPrice(){
+    const type = getSelectedKarthikaType();
+    const priceElement = document.getElementById("karthikaPrice");
+    const viewPriceButton = document.getElementById("karthikaViewPriceButton");
+    const bookButton = document.getElementById("karthikaBookButton");
+
+    priceElement.textContent = "₹" + getKarthikaPrice(type);
+    priceElement.hidden = false;
+    priceElement.dataset.confirmedType = type;
+    viewPriceButton.hidden = true;
+    bookButton.hidden = false;
+}
+
+function resetKarthikaPriceConfirmation(){
+    const priceElement = document.getElementById("karthikaPrice");
+    const viewPriceButton = document.getElementById("karthikaViewPriceButton");
+    const bookButton = document.getElementById("karthikaBookButton");
+
+    // Changing category returns the visitor to the single View Price action.
+    priceElement.hidden = true;
+    priceElement.textContent = "";
+    delete priceElement.dataset.confirmedType;
+    bookButton.hidden = true;
+    viewPriceButton.hidden = false;
+}
+
+function openSelectedKarthikaBooking(btn){
+    const type = getSelectedKarthikaType();
+    const priceElement = document.getElementById("karthikaPrice");
+
+    // Enforce the price-check step; never open the booking form without it.
+    if(priceElement.hidden || priceElement.dataset.confirmedType !== type){
+        alert("Please check and review the pooja price before booking.");
+        resetKarthikaPriceConfirmation();
+        return;
+    }
+
+    openPoojaPopup(
+        btn,
+        type,
+        "Karthika Masa Shivaratri – Rudrabhishekam",
+        "POOJA_007"
+    );
+}
+
+
+/* =====================================================
    OPEN POOJA POPUP
 ===================================================== */
 
@@ -1177,6 +1381,15 @@ function openPoojaPopup(
 
         return;
 
+    }
+
+    if(poojaId === "POOJA_007"){
+        const priceElement = document.getElementById("karthikaPrice");
+        if(!priceElement || priceElement.hidden || priceElement.dataset.confirmedType !== type){
+            alert("Please check and review the pooja price before booking.");
+            resetKarthikaPriceConfirmation();
+            return;
+        }
     }
 
 
@@ -1207,12 +1420,19 @@ function openPoojaPopup(
         : "";
 
 
-    document
-        .getElementById("popupTitle")
-        .innerText =
-        poojaName +
-        " - " +
-        type;
+    const popupPoojaName = (poojaId === "POOJA_007" && currentLanguage === "te")
+        ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం"
+        : poojaName;
+    const popupType = currentLanguage === "te"
+        ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[type] || type)
+        : type;
+    document.getElementById("popupTitle").innerText = popupPoojaName + " - " + popupType;
+
+    const bookingPriceSummary = document.getElementById("bookingPriceSummary");
+    if(bookingPriceSummary){
+        bookingPriceSummary.textContent = (currentLanguage === "te" ? "ఎంచుకున్న ధర: ₹" : "Selected Price: ₹") + selectedPrice;
+        bookingPriceSummary.style.display = "block";
+    }
 
 
     /* DEFAULT WISH / SANKALPAM */
@@ -1727,14 +1947,12 @@ function updateBookingButtons(){
                         /openPoojaPopup\(this,'[^']*','([^']*)','([^']*)'\)/
                     );
 
-
-                if(!match)
-
-                    return;
-
-
                 const poojaId =
-                    match[2];
+                    btn.getAttribute("data-pooja-id") ||
+                    (match ? match[2] : "");
+
+                if(!poojaId)
+                    return;
 
 
                 if(
@@ -1742,7 +1960,7 @@ function updateBookingButtons(){
                 ){
 
                     btn.textContent =
-                        "Book";
+                        btn.hasAttribute("data-pooja-id") ? "Book Now" : "Book";
 
                     btn.disabled =
                         false;
@@ -1799,6 +2017,10 @@ document.addEventListener(
     function(){
 
         updateBookingButtons();
+
+        document.querySelectorAll('input[name="karthikaType"]').forEach(function(radio){
+            radio.addEventListener("change", resetKarthikaPriceConfirmation);
+        });
 
         loadOfferEmails();
         loadKarthikaPackageEmails();
