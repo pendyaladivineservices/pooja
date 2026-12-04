@@ -305,17 +305,18 @@ header{
 .karthika-options input{accent-color:#ff6600}
 .karthika-actions{
     display:flex;
+    flex-direction:column;
     align-items:center;
-    flex-wrap:wrap;
     gap:10px;
     margin-top:10px;
 }
 .karthika-actions .btn{width:auto;min-width:175px}
 .karthika-price{
+    display:block;
     color:#cc0000;
     font-size:23px;
     font-weight:bold;
-    margin:0 8px 0 0;
+    margin:2px 0 0;
 }
 @media(max-width:600px){
     .karthika-card{
@@ -591,12 +592,9 @@ Pooja Services
       </div>
 
       <div class="karthika-actions">
-        <button class="btn" id="karthikaViewPriceButton" type="button" onclick="showKarthikaPrice()">
-          <span data-i18n="viewPrice">View Price</span>
-        </button>
-        <span id="karthikaPrice" class="price karthika-price" hidden aria-live="polite"></span>
+        <span id="karthikaPrice" class="price karthika-price" aria-live="polite">₹801</span>
         <button class="btn" id="karthikaBookButton" type="button"
-          data-pooja-id="POOJA_007" onclick="openSelectedKarthikaBooking(this)" hidden>
+          data-pooja-id="POOJA_007" onclick="openSelectedKarthikaBooking(this)">
           <span data-i18n="bookNow">Book Now</span>
         </button>
       </div>
@@ -643,10 +641,6 @@ overflow:auto;
 <h3 id="popupTitle" data-i18n="bookPooja">
 Book Pooja
 </h3>
-
-<div id="bookingPriceSummary" style="display:none;color:#cc0000;font-size:20px;font-weight:bold;margin:8px 0 14px;text-align:center;">
-</div>
-
 <input
 id="gothram" data-i18n-placeholder="gothram"
 placeholder="Gothram"
@@ -806,7 +800,7 @@ const languageText = {
     poojaServices:"Pooja Services", karthikaTitle:"Karthika Masa Shivaratri – Rudrabhishekam",
     karthikaDescription:"Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
     fourthSomavaram:"4th Karthika Somavaram", dateLabel:"Date:", selectCategory:"Select pooja category",
-    single:"Single", couple:"Couple", family:"Family", viewPrice:"View Price", bookNow:"Book Now",
+    single:"Single", couple:"Couple", family:"Family", bookNow:"Book Now",
     bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
     name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
     wish:"Your Wish / Sankalpam", wishLabel:"Wish / Sankalpam (సంకల్పం / మీ కోరిక)",
@@ -818,7 +812,7 @@ const languageText = {
     poojaServices:"పూజా సేవలు", karthikaTitle:"కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం",
     karthikaDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో రుద్రాభిషేకం నిర్వహించబడుతుంది.",
     fourthSomavaram:"4వ కార్తీక సోమవారం", dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
-    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", viewPrice:"ధర చూడండి", bookNow:"బుక్ చేయండి",
+    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి",
     bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
     name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
     wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"ఈ సంకల్పాన్ని మార్చవచ్చు, భర్తీ చేయవచ్చు లేదా అదనంగా చేర్చవచ్చు.",
@@ -844,10 +838,6 @@ function setLanguage(language){
   document.getElementById("langEnglish").classList.toggle("active", currentLanguage === "en");
   document.getElementById("langTelugu").classList.toggle("active", currentLanguage === "te");
   try { localStorage.setItem("pendyalaPoojaLanguage", currentLanguage); } catch(e) {}
-  const priceSummary = document.getElementById("bookingPriceSummary");
-  if(priceSummary && priceSummary.style.display !== "none" && selectedPrice){
-    priceSummary.textContent = (currentLanguage === "te" ? "ఎంచుకున్న ధర: ₹" : "Selected Price: ₹") + selectedPrice;
-  }
   if(document.getElementById("poojaPopup").style.display === "flex" && selectedPoojaId === "POOJA_007"){
     const title = currentLanguage === "te" ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం" : selectedPoojaName;
     const type = currentLanguage === "te" ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[selectedPoojaType]) : selectedPoojaType;
@@ -1316,42 +1306,17 @@ function getKarthikaPrice(type){
     return prices[type] || "801";
 }
 
-function showKarthikaPrice(){
+function updateKarthikaPrice(){
     const type = getSelectedKarthikaType();
     const priceElement = document.getElementById("karthikaPrice");
-    const viewPriceButton = document.getElementById("karthikaViewPriceButton");
-    const bookButton = document.getElementById("karthikaBookButton");
-
-    priceElement.textContent = "₹" + getKarthikaPrice(type);
-    priceElement.hidden = false;
-    priceElement.dataset.confirmedType = type;
-    viewPriceButton.hidden = true;
-    bookButton.hidden = false;
-}
-
-function resetKarthikaPriceConfirmation(){
-    const priceElement = document.getElementById("karthikaPrice");
-    const viewPriceButton = document.getElementById("karthikaViewPriceButton");
-    const bookButton = document.getElementById("karthikaBookButton");
-
-    // Changing category returns the visitor to the single View Price action.
-    priceElement.hidden = true;
-    priceElement.textContent = "";
-    delete priceElement.dataset.confirmedType;
-    bookButton.hidden = true;
-    viewPriceButton.hidden = false;
+    if(priceElement){
+        priceElement.textContent = "₹" + getKarthikaPrice(type);
+    }
 }
 
 function openSelectedKarthikaBooking(btn){
     const type = getSelectedKarthikaType();
-    const priceElement = document.getElementById("karthikaPrice");
-
-    // Enforce the price-check step; never open the booking form without it.
-    if(priceElement.hidden || priceElement.dataset.confirmedType !== type){
-        alert("Please check and review the pooja price before booking.");
-        resetKarthikaPriceConfirmation();
-        return;
-    }
+    updateKarthikaPrice();
 
     openPoojaPopup(
         btn,
@@ -1381,15 +1346,6 @@ function openPoojaPopup(
 
         return;
 
-    }
-
-    if(poojaId === "POOJA_007"){
-        const priceElement = document.getElementById("karthikaPrice");
-        if(!priceElement || priceElement.hidden || priceElement.dataset.confirmedType !== type){
-            alert("Please check and review the pooja price before booking.");
-            resetKarthikaPriceConfirmation();
-            return;
-        }
     }
 
 
@@ -1427,12 +1383,6 @@ function openPoojaPopup(
         ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[type] || type)
         : type;
     document.getElementById("popupTitle").innerText = popupPoojaName + " - " + popupType;
-
-    const bookingPriceSummary = document.getElementById("bookingPriceSummary");
-    if(bookingPriceSummary){
-        bookingPriceSummary.textContent = (currentLanguage === "te" ? "ఎంచుకున్న ధర: ₹" : "Selected Price: ₹") + selectedPrice;
-        bookingPriceSummary.style.display = "block";
-    }
 
 
     /* DEFAULT WISH / SANKALPAM */
@@ -2019,8 +1969,9 @@ document.addEventListener(
         updateBookingButtons();
 
         document.querySelectorAll('input[name="karthikaType"]').forEach(function(radio){
-            radio.addEventListener("change", resetKarthikaPriceConfirmation);
+            radio.addEventListener("change", updateKarthikaPrice);
         });
+        updateKarthikaPrice();
 
         loadOfferEmails();
         loadKarthikaPackageEmails();
