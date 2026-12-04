@@ -51,6 +51,28 @@ header{
     margin-top:5px;
 }
 
+.language-switcher{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+    padding:8px 14px;
+    background:#fff5e6;
+}
+.language-switcher button{
+    border:1px solid #ff6600;
+    background:white;
+    color:#ff6600;
+    border-radius:18px;
+    padding:6px 13px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.language-switcher button.active{
+    background:#ff6600;
+    color:white;
+}
+
 /* MENU */
 .menu{
     background:white;
@@ -330,6 +352,11 @@ input[type="time"]{
 </div>
 </header>
 
+<div class="language-switcher" aria-label="Language selection">
+  <button type="button" id="langEnglish" class="active" onclick="setLanguage('en')">English</button>
+  <button type="button" id="langTelugu" onclick="setLanguage('te')">తెలుగు</button>
+</div>
+
 <!-- <div class="menu">
 <a href="#poojas">Poojas</a>
 <a href="#astrology">Astrology</a>
@@ -337,10 +364,10 @@ input[type="time"]{
 </div> -->
 
 <div class="menu">
-<a href="index.html">Poojas</a>
-<a href="astrology.html">Astrology</a>
-<a href="muhurthas.html">Muhurthas</a>
-<a href="products.html">Products</a>
+<a href="index.html" data-i18n="navPoojas">Poojas</a>
+<a href="astrology.html" data-i18n="navAstrology">Astrology</a>
+<a href="muhurthas.html" data-i18n="navMuhurthas">Muhurthas</a>
+<a href="products.html" data-i18n="navProducts">Products</a>
 <!-- <a href="learnings.html">Learnings</a> -->
 </div>
     
@@ -350,7 +377,7 @@ input[type="time"]{
 
 <!-- ================= ASTROLOGY ================= -->
 <div id="astrology" class="section-card">
-<h2 class="section-title">Astrology Services</h2>
+<h2 class="section-title" data-i18n="astrologyServices">Astrology Services</h2>
 
 <div class="slider-wrapper">
 <button class="arrow left" onclick="scrollSlider(this, -1)">&#10094;</button>
@@ -361,9 +388,9 @@ input[type="time"]{
 <!-- SINGLE -->
 <div class="service-card">
 <div class="card-content">
-<h3>Personalized Horoscope Guidance</h3>
+<h3 data-i18n="personalizedHoroscope">Personalized Horoscope Guidance</h3>
 <p class="desc">
-Personalized horoscope guidance based on your birth details and specific question. Insights on key planetary influences, possible outcomes, timelines, and suitable remedies will be shared by Email.
+<span data-i18n="personalizedHoroscopeDesc">Personalized horoscope guidance based on your birth details and specific question. Insights on key planetary influences, possible outcomes, timelines, and suitable remedies will be shared by Email.</span>
 </p>
 <div class="price">₹1000</div>
 </div>
@@ -371,7 +398,7 @@ Personalized horoscope guidance based on your birth details and specific questio
 <div class="card-footer">
 <img src="Images/astrology/Single horoscope.png">
 
-<button class="btn"
+<button class="btn" data-i18n="book"
 onclick="openAstrologyPopup('single','Personalized Horoscope Guidance','1000')">
 Book
 </button>
@@ -382,9 +409,9 @@ Book
 <!-- Couple -->
 <div class="service-card">
 <div class="card-content">
-<h3>Couple Horoscope Guidance</h3>
+<h3 data-i18n="coupleHoroscope">Couple Horoscope Guidance</h3>
 <p class="desc">
-Personalized horoscope guidance based on both birth details and your specific question. Relationship insights, possible outcomes, timelines, and suitable remedies will be shared by Email.
+<span data-i18n="coupleHoroscopeDesc">Personalized horoscope guidance based on both birth details and your specific question. Relationship insights, possible outcomes, timelines, and suitable remedies will be shared by Email.</span>
 </p>
 <div class="price">₹1500</div>
 </div>
@@ -392,7 +419,7 @@ Personalized horoscope guidance based on both birth details and your specific qu
 <div class="card-footer">
 <img src="Images/astrology/Marriage Matching.png">
 
-<button class="btn"
+<button class="btn" data-i18n="book"
 onclick="openAstrologyPopup('couple','Couple Horoscope Guidance','1500')">
 Book
 </button>
@@ -403,9 +430,9 @@ Book
 <!-- PERSONAL -->
 <div class="service-card">
 <div class="card-content">
-<h3>Personal Call Consultation</h3>
+<h3 data-i18n="personalCall">Personal Call Consultation</h3>
 <p class="desc">
-Personalized astrology Call consultation to understand your horoscope, doshas, yogas, life challenges, and effective remedies with expert guidance.
+<span data-i18n="personalCallDesc">Personalized astrology Call consultation to understand your horoscope, doshas, yogas, life challenges, and effective remedies with expert guidance.</span>
 </p>
 <div class="price">₹2500</div>
 </div>
@@ -413,7 +440,7 @@ Personalized astrology Call consultation to understand your horoscope, doshas, y
 <div class="card-footer">
 <img src="Images/astrology/Single Consultation.png">
 
-<button class="btn"
+<button class="btn" data-i18n="book"
 onclick="openAstrologyPopup('single','Personal Call Consultation','2500')">
 Book
 </button>
@@ -424,9 +451,9 @@ Book
 <!-- COUPLE -->
 <div class="service-card">
 <div class="card-content">
-<h3>Couple Call Consultation</h3>
+<h3 data-i18n="coupleCall">Couple Call Consultation</h3>
 <p class="desc">
-Call consultation for couples to analyze compatibility, relationship strengths, challenges, doshas, and suitable remedies for a harmonious future together.
+<span data-i18n="coupleCallDesc">Call consultation for couples to analyze compatibility, relationship strengths, challenges, doshas, and suitable remedies for a harmonious future together.</span>
 </p>
 <div class="price">₹3500</div>
 </div>
@@ -434,7 +461,7 @@ Call consultation for couples to analyze compatibility, relationship strengths, 
 <div class="card-footer">
 <img src="Images/astrology/Couple Call.png">
 
-<button class="btn"
+<button class="btn" data-i18n="book"
 onclick="openAstrologyPopup('couple','Couple Call Consultation','3500')">
 Book
 </button>
@@ -511,13 +538,13 @@ overflow:auto;
 text-align:left;
 ">
 
-<h3>Astrology Booking</h3>
+<h3 data-i18n="astrologyBooking">Astrology Booking</h3>
 
-<input id="astro_name1"
+<input id="astro_name1" data-i18n-placeholder="fullName"
 placeholder="Full Name"
 style="padding:10px;margin:5px 0;">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="dateOfBirth">
 Date of Birth
 </label>    
 <input id="astro_dob1"
@@ -536,7 +563,7 @@ box-sizing:border-box;
 appearance:none;
 ">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="timeOfBirth">
 Time of Birth
 </label>
 <input id="astro_tob1"
@@ -556,7 +583,7 @@ appearance:none;
 ">
 
 
-<input id="astro_pob1"
+<input id="astro_pob1" data-i18n-placeholder="placeOfBirth"
 placeholder="Place of Birth"
 style="padding:10px;margin:5px 0;">
 
@@ -564,11 +591,11 @@ style="padding:10px;margin:5px 0;">
 
 <div id="secondPersonAstro" style="display:none;">
 
-<input id="astro_name2"
+<input id="astro_name2" data-i18n-placeholder="secondFullName"
 placeholder="Second Person Full Name"
 style="padding:10px;margin:5px 0;">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="secondDateOfBirth">
 Second Person Date of Birth
 </label>    
 <input id="astro_dob2"
@@ -587,7 +614,7 @@ box-sizing:border-box;
 appearance:none;
 ">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="secondTimeOfBirth">
 Second Person Time of Birth
 </label>
 <input id="astro_tob2"
@@ -607,28 +634,28 @@ appearance:none;
 ">
 
     
-<input id="astro_pob2"
+<input id="astro_pob2" data-i18n-placeholder="secondPlaceOfBirth"
 placeholder="Second Person Place of Birth"
 style="padding:10px;margin:5px 0;">
 
 </div>
 
-<textarea id="astro_reason"
+<textarea id="astro_reason" data-i18n-placeholder="yourQuestion"
 placeholder="Your Question / Area of Concern"
 style="padding:10px;margin:5px 0;"></textarea>
 
-<input id="astro_phone"
+<input id="astro_phone" data-i18n-placeholder="phoneNumber"
 placeholder="Phone Number"
 style="padding:10px;margin:5px 0;">
 
-<input id="astro_email"
+<input id="astro_email" data-i18n-placeholder="emailId"
 placeholder="Email ID"
 style="padding:10px;margin:5px 0;">
 
 <!-- //Slot selection -->
 <div id="slotSection" style="display:none;">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="consultationDate">
 Consultation Date
 </label>
 
@@ -644,7 +671,7 @@ border-radius:8px;
 font-size:16px;
 ">
 
-<label style="font-size:14px;font-weight:bold;">
+<label style="font-size:14px;font-weight:bold;" data-i18n="availableSlots">
 Available Time Slots (IST)
 </label>
 
@@ -658,7 +685,7 @@ border:1px solid #999;
 border-radius:8px;
 font-size:16px;
 ">
-<option value="">Select Slot</option>
+<option value="" data-i18n="selectSlot">Select Slot</option>
 </select>
 
 </div>    
@@ -674,7 +701,7 @@ border:none;
 border-radius:6px;
 margin-top:10px;
 ">
-Proceed to Payment
+<span data-i18n="proceedPayment">Proceed to Payment</span>
 </button>
 
 <button
@@ -684,7 +711,7 @@ width:100%;
 padding:10px;
 margin-top:10px;
 ">
-Cancel
+<span data-i18n="cancel">Cancel</span>
 </button>
 
 </div>
@@ -692,6 +719,91 @@ Cancel
 
     
 <script>
+
+/* Bilingual UI support - same switcher style and behavior as index.html.
+   Booking identifiers, prices, payload values and payment flow remain unchanged. */
+let currentLanguage = "en";
+
+const astrologyLanguageText = {
+  en: {
+    navPoojas:"Poojas", navAstrology:"Astrology", navMuhurthas:"Muhurthas", navProducts:"Products",
+    astrologyServices:"Astrology Services",
+    personalizedHoroscope:"Personalized Horoscope Guidance",
+    personalizedHoroscopeDesc:"Personalized horoscope guidance based on your birth details and specific question. Insights on key planetary influences, possible outcomes, timelines, and suitable remedies will be shared by Email.",
+    coupleHoroscope:"Couple Horoscope Guidance",
+    coupleHoroscopeDesc:"Personalized horoscope guidance based on both birth details and your specific question. Relationship insights, possible outcomes, timelines, and suitable remedies will be shared by Email.",
+    personalCall:"Personal Call Consultation",
+    personalCallDesc:"Personalized astrology Call consultation to understand your horoscope, doshas, yogas, life challenges, and effective remedies with expert guidance.",
+    coupleCall:"Couple Call Consultation",
+    coupleCallDesc:"Call consultation for couples to analyze compatibility, relationship strengths, challenges, doshas, and suitable remedies for a harmonious future together.",
+    book:"Book", astrologyBooking:"Astrology Booking", dateOfBirth:"Date of Birth", timeOfBirth:"Time of Birth",
+    secondDateOfBirth:"Second Person Date of Birth", secondTimeOfBirth:"Second Person Time of Birth",
+    consultationDate:"Consultation Date", availableSlots:"Available Time Slots (IST)", selectSlot:"Select Slot",
+    proceedPayment:"Proceed to Payment", cancel:"Cancel",
+    selectFutureDate:"Please select a valid future date", loadingSlots:"Loading Slots...", errorLoadingSlots:"Error loading slots",
+    fullName:"Full Name", placeOfBirth:"Place of Birth", secondFullName:"Second Person Full Name",
+    secondPlaceOfBirth:"Second Person Place of Birth", yourQuestion:"Your Question / Area of Concern",
+    phoneNumber:"Phone Number", emailId:"Email ID"
+  },
+  te: {
+    navPoojas:"పూజలు", navAstrology:"జ్యోతిష్యం", navMuhurthas:"ముహూర్తాలు", navProducts:"ఉత్పత్తులు",
+    astrologyServices:"జ్యోతిష్య సేవలు",
+    personalizedHoroscope:"వ్యక్తిగత జాతక మార్గదర్శనం",
+    personalizedHoroscopeDesc:"మీ జనన వివరాలు మరియు నిర్దిష్ట ప్రశ్న ఆధారంగా వ్యక్తిగత జాతక విశ్లేషణ అందించబడుతుంది. గ్రహ ప్రభావాలు, సంభావ్య ఫలితాలు, కాల నిర్ణయం మరియు తగిన పరిహారాలను ఈమెయిల్ ద్వారా తెలియజేస్తాము.",
+    coupleHoroscope:"దంపతుల జాతక మార్గదర్శనం",
+    coupleHoroscopeDesc:"ఇద్దరి జనన వివరాలు మరియు మీ ప్రశ్న ఆధారంగా జాతక విశ్లేషణ అందించబడుతుంది. సంబంధ అనుకూలత, బలాలు, సంభావ్య ఫలితాలు, కాల నిర్ణయం మరియు తగిన పరిహారాలను ఈమెయిల్ ద్వారా తెలియజేస్తాము.",
+    personalCall:"వ్యక్తిగత ఫోన్ సంప్రదింపు",
+    personalCallDesc:"మీ జాతకం, దోషాలు, యోగాలు, జీవితంలోని సవాళ్లు మరియు తగిన పరిహారాల గురించి నిపుణుల మార్గదర్శనంతో ఫోన్ ద్వారా సంప్రదించవచ్చు.",
+    coupleCall:"దంపతుల ఫోన్ సంప్రదింపు",
+    coupleCallDesc:"దంపతుల అనుకూలత, సంబంధంలోని బలాలు, సవాళ్లు, దోషాలు మరియు సుఖమయమైన భవిష్యత్తుకు తగిన పరిహారాలపై ఫోన్ ద్వారా సంప్రదింపు అందించబడుతుంది.",
+    book:"బుక్ చేయండి", astrologyBooking:"జ్యోతిష్య బుకింగ్", dateOfBirth:"పుట్టిన తేదీ", timeOfBirth:"పుట్టిన సమయం",
+    secondDateOfBirth:"రెండవ వ్యక్తి పుట్టిన తేదీ", secondTimeOfBirth:"రెండవ వ్యక్తి పుట్టిన సమయం",
+    consultationDate:"సంప్రదింపు తేదీ", availableSlots:"అందుబాటులో ఉన్న సమయాలు (IST)", selectSlot:"సమయాన్ని ఎంచుకోండి",
+    proceedPayment:"చెల్లింపుకు కొనసాగండి", cancel:"రద్దు చేయండి",
+    selectFutureDate:"దయచేసి రాబోయే తేదీని ఎంచుకోండి", loadingSlots:"సమయాలు లోడ్ అవుతున్నాయి...", errorLoadingSlots:"సమయాలను లోడ్ చేయడంలో లోపం",
+    fullName:"పూర్తి పేరు", placeOfBirth:"పుట్టిన ప్రదేశం", secondFullName:"రెండవ వ్యక్తి పూర్తి పేరు",
+    secondPlaceOfBirth:"రెండవ వ్యక్తి పుట్టిన ప్రదేశం", yourQuestion:"మీ ప్రశ్న / సమస్య",
+    phoneNumber:"ఫోన్ నంబర్", emailId:"ఈమెయిల్ ఐడీ"
+  }
+};
+
+function astroText(key){
+  return astrologyLanguageText[currentLanguage][key] || astrologyLanguageText.en[key] || key;
+}
+
+function setLanguage(language){
+  currentLanguage = language === "te" ? "te" : "en";
+  const words = astrologyLanguageText[currentLanguage];
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.getAttribute("data-i18n");
+    if(words[key]) element.textContent = words[key];
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+    const key = element.getAttribute("data-i18n-placeholder");
+    if(words[key]) element.placeholder = words[key];
+  });
+
+  document.getElementById("langEnglish").classList.toggle("active", currentLanguage === "en");
+  document.getElementById("langTelugu").classList.toggle("active", currentLanguage === "te");
+
+  try { localStorage.setItem("pendyalaPoojaLanguage", currentLanguage); } catch(e) {}
+
+  const slotSelect = document.getElementById("consultSlot");
+  if(slotSelect && slotSelect.options.length){
+    const first = slotSelect.options[0];
+    if(first.value === ""){
+      first.textContent = astroText("selectSlot");
+    }
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function(){
+  let savedLanguage = "en";
+  try { savedLanguage = localStorage.getItem("pendyalaPoojaLanguage") || "en"; } catch(e) {}
+  setLanguage(savedLanguage);
+});
 
 function scrollSlider(btn, dir){
 
@@ -799,21 +911,21 @@ function submitAstrology(){
     if(!name1 || !dob1 || !tob1 || !pob1 ||
        !reason || !phone || !email){
 
-        alert("Please fill all required fields");
+        alert(currentLanguage === "te" ? "దయచేసి అవసరమైన అన్ని వివరాలను నమోదు చేయండి" : "Please fill all required fields");
 
         return;
     }
 
     if(!nameRegex.test(name1)){
 
-        alert("Invalid name");
+        alert(currentLanguage === "te" ? "పేరు చెల్లుబాటు కావడం లేదు" : "Invalid name");
 
         return;
     }
 
     if(!phoneRegex.test(phone)){
 
-        alert("Invalid phone number");
+        alert(currentLanguage === "te" ? "సరైన ఫోన్ నంబర్ నమోదు చేయండి" : "Invalid phone number");
 
         return;
     }
@@ -824,7 +936,7 @@ function submitAstrology(){
     
         if(!consultDate || !consultSlot){
     
-            alert("Please select consultation slot");
+            alert(currentLanguage === "te" ? "దయచేసి సంప్రదింపు సమయాన్ని ఎంచుకోండి" : "Please select consultation slot");
     
             return;
         }
@@ -833,7 +945,7 @@ function submitAstrology(){
     
     if(!emailRegex.test(email)){
 
-        alert("Invalid email");
+        alert(currentLanguage === "te" ? "సరైన ఈమెయిల్ ఐడీ నమోదు చేయండి" : "Invalid email");
 
         return;
     }
@@ -843,7 +955,7 @@ function submitAstrology(){
 
         if(!name2 || !dob2 || !tob2 || !pob2){
 
-            alert("Please fill second person details");
+            alert(currentLanguage === "te" ? "దయచేసి రెండవ వ్యక్తి వివరాలను నమోదు చేయండి" : "Please fill second person details");
 
             return;
         }
@@ -1013,7 +1125,7 @@ function setupConsultationDate(){
 
         if(this.value < minDate){
 
-            alert("Please select a valid future date");
+            alert(astroText("selectFutureDate"));
 
             this.value = minDate;
 
@@ -1030,7 +1142,7 @@ async function loadAvailableSlots(date){
     document.getElementById("consultSlot");
 
     slotSelect.innerHTML =
-    '<option value="">Loading Slots...</option>';
+    '<option value="">' + astroText("loadingSlots") + '</option>';
 
     try{
 
@@ -1041,7 +1153,7 @@ async function loadAvailableSlots(date){
         const bookedForDate = await response.json();
 
         slotSelect.innerHTML =
-        '<option value="">Select Slot</option>';
+        '<option value="">' + astroText("selectSlot") + '</option>';
 
         allSlots.forEach(slot => {
 
@@ -1062,7 +1174,7 @@ async function loadAvailableSlots(date){
         console.error(err);
 
         slotSelect.innerHTML =
-        '<option value="">Error loading slots</option>';
+        '<option value="">' + astroText("errorLoadingSlots") + '</option>';
     }
 }
 document.addEventListener("change", function(e){
