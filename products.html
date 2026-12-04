@@ -51,6 +51,28 @@ header{
 }
 
 /* MENU */
+.language-switcher{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+    padding:8px 14px;
+    background:#fff5e6;
+}
+.language-switcher button{
+    border:1px solid #ff6600;
+    background:white;
+    color:#ff6600;
+    border-radius:18px;
+    padding:6px 13px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.language-switcher button.active{
+    background:#ff6600;
+    color:white;
+}
+
 .menu{
     background:white;
     padding:10px;
@@ -317,18 +339,25 @@ select{
 </div>
 </header>
 
+<div class="language-switcher" aria-label="Language selection">
+  <button type="button" id="langEnglish" class="active" onclick="setLanguage('en')">English</button>
+  <button type="button" id="langTelugu" onclick="setLanguage('te')">తెలుగు</button>
+</div>
+
+
+
 <div class="menu">
-<a href="index.html">Poojas</a>
-<a href="astrology.html">Astrology</a>
-<a href="products.html">Products</a>
+<a href="index.html" data-en="Poojas" data-te="పూజలు">Poojas</a>
+<a href="astrology.html" data-en="Astrology" data-te="జ్యోతిష్యం">Astrology</a>
+<a href="products.html" data-en="Products" data-te="ఉత్పత్తులు">Products</a>
 <!-- <a href="learnings.html">Learnings</a> -->
 </div>
 
 <div class="container">
 
-<input type="text" id="searchBox" placeholder="Search products...">
+<input type="text" id="searchBox" placeholder="Search products..." data-placeholder-en="Search products..." data-placeholder-te="ఉత్పత్తులను వెతకండి...">
 
-<h2 class="section-title">Spiritual Products</h2>
+<h2 class="section-title" data-en="Spiritual Products" data-te="ఆధ్యాత్మిక ఉత్పత్తులు">Spiritual Products</h2>
 
 <div class="products">
 
@@ -345,9 +374,9 @@ select{
 <button class="slide-btn slide-next" onclick="moveSlide(this, 1)">&#10095;</button>
 </div>
 
-<h3>Kubera Potli (Kubera Yantram) </h3>
+<h3 data-en="Kubera Potli (Kubera Yantram)" data-te="కుబేర పొట్లి (కుబేర యంత్రం)">Kubera Potli (Kubera Yantram) </h3>
 
-<p class="desc">
+<p class="desc" data-en="A sacred and highly energized Kuber Potli. Ideal for homes, businesses, cash counters and lockers." data-te="పవిత్రంగా శక్తివంతం చేయబడిన కుబేర పొట్లి. గృహాలు, వ్యాపార సంస్థలు, నగదు కౌంటర్లు మరియు లాకర్లలో ఉంచుకోవడానికి అనువైనది.">
 A sacred and highly energized Kuber Potli.
 Ideal for homes, businesses, cash counters and lockers.
 </p>
@@ -440,8 +469,8 @@ Buy Now
 <button onclick="changeQty(this,1)">+</button>
 </div>
 
-<button class="btn" onclick="openDetails(this, 'Spatika Shivlingam', '₹1149', 'Spatika Shivlingam helps in spiritual growth, peace of mind, Shiva blessings and positivity inside home.')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Spatika Shivlingam', '₹1149', 'Spatika Shivlingam helps in spiritual growth, peace of mind, Shiva blessings and positivity inside home.')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div>
 
 <div class="card" data-is-digital="false">
@@ -461,8 +490,8 @@ Buy Now
 <button onclick="changeQty(this,1)">+</button>
 </div>
 
-<button class="btn" onclick="openDetails(this, 'Marakatha Shivlingam', '₹1099', 'Marakatha Shivlingam is believed to attract prosperity, calmness and abundance.')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Marakatha Shivlingam', '₹1099', 'Marakatha Shivlingam is believed to attract prosperity, calmness and abundance.')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div>
 
 <div class="card" data-is-digital="false">
@@ -482,8 +511,8 @@ Buy Now
 <button onclick="changeQty(this,1)">+</button>
 </div>
 
-<button class="btn" onclick="openDetails(this, 'Navagraha Mala', '₹5500', 'Balances all planetary energies and removes doshas.')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Navagraha Mala', '₹5500', 'Balances all planetary energies and removes doshas.')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div>
 
 <div class="card" data-is-digital="false">
@@ -503,8 +532,8 @@ Buy Now
 <button onclick="changeQty(this,1)">+</button>
 </div>
 
-<button class="btn" onclick="openDetails(this, 'Spatika Nandi (1 inch)', '₹1099', 'Spatika Nandi brings peace, stability and removes negative energies.')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Spatika Nandi (1 inch)', '₹1099', 'Spatika Nandi brings peace, stability and removes negative energies.')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div>
 
 <div class="card" data-is-digital="false">
@@ -524,8 +553,8 @@ Buy Now
 <button onclick="changeQty(this,1)">+</button>
 </div>
     
-<button class="btn" onclick="openDetails(this, 'Marakatha Nandi (1 inch)', '₹1099', 'Improves focus, calmness, and positive vibrations.')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Marakatha Nandi (1 inch)', '₹1099', 'Improves focus, calmness, and positive vibrations.')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div>
 
 <div class="card" data-is-digital="false">
@@ -551,8 +580,8 @@ Shipping: ₹100
 <button onclick="changeQty(this,1)">+</button>
 </div>
 
-<button class="btn" onclick="openDetails(this, 'Hanuman Chalisa Colouring Book for Kids', '₹450', 'Let kids chant, color and connect with Hanuman. (Price includes ₹350 book cost and ₹100 shipping fee)')">View Details</button>
-<button class="btn" onclick="openCheckout(this)">Buy Now</button>
+<button class="btn" onclick="openDetails(this, 'Hanuman Chalisa Colouring Book for Kids', '₹450', 'Let kids chant, color and connect with Hanuman. (Price includes ₹350 book cost and ₹100 shipping fee)')" data-en="View Details" data-te="వివరాలు చూడండి">View Details</button>
+<button class="btn" onclick="openCheckout(this)" data-en="Buy Now" data-te="ఇప్పుడే కొనండి">Buy Now</button>
 </div> -->
 
 <div class="card" data-is-digital="true">
@@ -565,8 +594,8 @@ Shipping: ₹100
 <button class="slide-btn slide-next" onclick="moveSlide(this, 1)">&#10095;</button>
 </div>
 
-<h3>Shiva Puranam Soft Copy</h3>
-<p class="desc">Instant downloadable Telugu Shiva Puranam PDF (soft copy).</p>
+<h3 data-en="Shiva Puranam Soft Copy" data-te="శివ పురాణం సాఫ్ట్ కాపీ">Shiva Puranam Soft Copy</h3>
+<p class="desc" data-en="Instant downloadable Telugu Shiva Puranam PDF (soft copy)." data-te="తెలుగు శివ పురాణం PDF ను వెంటనే డౌన్‌లోడ్ చేసుకోవచ్చు.">Instant downloadable Telugu Shiva Puranam PDF (soft copy).</p>
 
 <div class="price">₹69</div>
 
@@ -590,9 +619,9 @@ Buy Now (Digital)
              alt="Varalakshmi Vratham">
     </div>
 
-    <h3>Varalakshmi Vratham Pooja & Katha</h3>
+    <h3 data-en="Varalakshmi Vratham Pooja & Katha" data-te="వరలక్ష్మీ వ్రత పూజ మరియు కథ">Varalakshmi Vratham Pooja & Katha</h3>
 
-    <p class="desc">
+    <p class="desc" data-en="Complete Telugu Varalakshmi Vratham Pooja Vidhanam and Katha PDF." data-te="తెలుగులో సంపూర్ణ వరలక్ష్మీ వ్రత పూజా విధానం మరియు కథ PDF.">
         Complete Telugu Varalakshmi Vratham Pooja Vidhanam and Katha PDF.
     </p>
 
@@ -615,24 +644,24 @@ Buy Now (Digital)
 <div class="popup-title" id="detailsTitle"></div>
 <div class="popup-price" id="detailsPrice"></div>
 <div class="popup-desc" id="detailsDesc"></div>
-<button class="btn close-btn" onclick="closeDetails()">Close</button>
+<button class="btn close-btn" onclick="closeDetails()" data-en="Close" data-te="మూసివేయండి">Close</button>
 </div>
 </div>
 
 <div class="popup-bg" id="checkoutPopup">
 <div class="popup-box">
-<h2 style="text-align:center;color:#8B0000;margin-top:0;">Enter Details</h2>
+<h2 style="text-align:center;color:#8B0000;margin-top:0;" data-en="Enter Details" data-te="వివరాలు నమోదు చేయండి">Enter Details</h2>
 
-<b>Product:</b> <span id="popup_product_name"></span><br><br>
-<b>Quantity:</b> <span id="popup_qty"></span><br><br>
-<b>Total Amount:</b> ₹<span id="popup_amount"></span>
+<b data-en="Product:" data-te="ఉత్పత్తి:">Product:</b> <span id="popup_product_name"></span><br><br>
+<b data-en="Quantity:" data-te="పరిమాణం:">Quantity:</b> <span id="popup_qty"></span><br><br>
+<b data-en="Total Amount:" data-te="మొత్తం:">Total Amount:</b> ₹<span id="popup_amount"></span>
 
-<input id="c_name" placeholder="Full Name">
-<input id="c_phone" placeholder="Indian Mobile Number" maxlength="10" inputmode="numeric">
-<textarea id="c_address" placeholder="Full Indian Address"></textarea>
+<input id="c_name" placeholder="Full Name" data-placeholder-en="Full Name" data-placeholder-te="పూర్తి పేరు">
+<input id="c_phone" placeholder="Indian Mobile Number" data-placeholder-en="Indian Mobile Number" data-placeholder-te="భారతీయ మొబైల్ నంబర్" maxlength="10" inputmode="numeric">
+<textarea id="c_address" placeholder="Full Indian Address" data-placeholder-en="Full Indian Address" data-placeholder-te="పూర్తి భారతీయ చిరునామా"></textarea>
 
 <select id="c_state">
-<option value="">Select State</option>
+<option value="" data-en="Select State" data-te="రాష్ట్రాన్ని ఎంచుకోండి">Select State</option>
 <option>Andhra Pradesh</option>
 <option>Arunachal Pradesh</option>
 <option>Assam</option>
@@ -664,15 +693,49 @@ Buy Now (Digital)
 <option>Delhi</option>
 </select>
 
-<input id="c_pincode" placeholder="6 Digit PIN Code" maxlength="6" inputmode="numeric">
-<input id="c_email" placeholder="Email">
+<input id="c_pincode" placeholder="6 Digit PIN Code" data-placeholder-en="6 Digit PIN Code" data-placeholder-te="6 అంకెల పిన్ కోడ్" maxlength="6" inputmode="numeric">
+<input id="c_email" placeholder="Email" data-placeholder-en="Email" data-placeholder-te="ఇమెయిల్">
 
-<button class="btn" onclick="submitOrder()">Proceed to Payment</button>
-<button class="btn close-btn" onclick="closeCheckout()">Cancel</button>
+<button class="btn" onclick="submitOrder()" data-en="Proceed to Payment" data-te="చెల్లింపుకు కొనసాగండి">Proceed to Payment</button>
+<button class="btn close-btn" onclick="closeCheckout()" data-en="Cancel" data-te="రద్దు చేయండి">Cancel</button>
 </div>
 </div>
 
 <script>
+
+/* ENGLISH / TELUGU LANGUAGE SWITCH */
+let currentLanguage = "en";
+const productTitlesTe = {
+  "Kuber Yantram in Potli": "కుబేర పొట్లిలో కుబేర యంత్రం",
+  "Shiva Puranam Telugu Soft Copy": "శివ పురాణం తెలుగు సాఫ్ట్ కాపీ"
+};
+const productDescriptionsTe = {
+  "A sacred and highly energized wealth symbol believed to support prosperity, abundance and financial stability.\n\nBenefits:\n• Attracts positive energy for wealth and prosperity.\n• Supports financial stability and business growth.\n• Invokes abundance and prosperity at home.\n• Symbolizes the intention to preserve and respect wealth.\n\nWhere to Place:\n• Business: Near the cash counter / cash drawer, facing North.\n• Home: In the wardrobe or locker with valuables, facing North.\n• Puja Room: In the puja space, facing North.\n\nShipping charges: ₹100 extra.":
+  "సంపద, సమృద్ధి మరియు ఆర్థిక స్థిరత్వానికి తోడ్పడుతుందని విశ్వసించే పవిత్రమైన, శక్తివంతమైన సంపద చిహ్నం.\n\nప్రయోజనాలు:\n• సంపద మరియు శ్రేయస్సుకు అనుకూలమైన శక్తిని ఆకర్షిస్తుంది.\n• ఆర్థిక స్థిరత్వం మరియు వ్యాపార అభివృద్ధికి తోడ్పడుతుంది.\n• ఇంట్లో సమృద్ధి, శుభాన్ని సూచిస్తుంది.\n• సంపదను కాపాడుకోవడం, గౌరవించడం అనే సంకల్పానికి ప్రతీక.\n\nఎక్కడ ఉంచాలి:\n• వ్యాపారం: నగదు కౌంటర్ / క్యాష్ డ్రాయర్ దగ్గర ఉత్తరం వైపు ఉంచండి.\n• ఇల్లు: విలువైన వస్తువులు ఉంచే అల్మారా లేదా లాకర్‌లో ఉత్తరం వైపు ఉంచండి.\n• పూజ గది: పూజా స్థలంలో ఉత్తరం వైపు ఉంచండి.\n\nషిప్పింగ్ ఛార్జీలు: అదనంగా ₹100."
+};
+function setLanguage(lang){
+  currentLanguage=lang;
+  document.documentElement.lang=lang==="te"?"te":"en";
+  document.querySelectorAll("[data-en][data-te]").forEach(el=>{
+    el.textContent=el.getAttribute(lang==="te"?"data-te":"data-en");
+  });
+  document.querySelectorAll("[data-placeholder-en][data-placeholder-te]").forEach(el=>{
+    el.placeholder=el.getAttribute(lang==="te"?"data-placeholder-te":"data-placeholder-en");
+  });
+  document.getElementById("langEnglish").classList.toggle("active",lang==="en");
+  document.getElementById("langTelugu").classList.toggle("active",lang==="te");
+  try { localStorage.setItem("pendyalaPoojaLanguage", lang); } catch(e) {}
+  const search=document.getElementById("searchBox");
+  if(search) search.placeholder=lang==="te"?"ఉత్పత్తులను వెతకండి...":"Search products...";
+}
+function translatedTitle(value){return currentLanguage==="te"?(productTitlesTe[value]||value):value;}
+function translatedDescription(value){return currentLanguage==="te"?(productDescriptionsTe[value]||value):value;}
+document.addEventListener("DOMContentLoaded",()=>{
+  let savedLanguage="en";
+  try { savedLanguage=localStorage.getItem("pendyalaPoojaLanguage") || "en"; } catch(e) {}
+  setLanguage(savedLanguage);
+});
+
 /* SLIDER JAVASCRIPT */
 function moveSlide(btn, direction) {
     let slider = btn.parentElement;
@@ -715,14 +778,14 @@ function openDetails(btn, title, price, desc) {
     let activeImg = card.querySelector(".slider img.active");
     let isDigital = card.getAttribute("data-is-digital") === "true";
     
-    document.getElementById("detailsTitle").innerText = title;
+    document.getElementById("detailsTitle").innerText = translatedTitle(title);
     document.getElementById("detailsImage").src = activeImg ? activeImg.src : "";
-    document.getElementById("detailsDesc").innerText = desc;
+    document.getElementById("detailsDesc").innerText = translatedDescription(desc);
     
     if(isDigital) {
-        document.getElementById("detailsPrice").innerHTML = "Price: " + price + " <span style='color: green; font-size: 13px; font-weight: normal;'>(Digital Product — No Shipping Charges)</span>";
+        document.getElementById("detailsPrice").innerHTML = (currentLanguage==="te"?"ధర: ":"Price: ")+price+(currentLanguage==="te"?" <span style='color:green;font-size:13px;font-weight:normal;'>(డిజిటల్ ఉత్పత్తి — షిప్పింగ్ ఛార్జీలు లేవు)</span>":" <span style='color:green;font-size:13px;font-weight:normal;'>(Digital Product — No Shipping Charges)</span>");
     } else {
-        document.getElementById("detailsPrice").innerHTML = "Price: " + price + " <span style='color: #666; font-size: 13px; font-weight: normal;'>(+ ₹100 Delivery & Shipping Fee)</span>";
+        document.getElementById("detailsPrice").innerHTML = (currentLanguage==="te"?"ధర: ":"Price: ")+price+(currentLanguage==="te"?" <span style='color:#666;font-size:13px;font-weight:normal;'>(అదనంగా ₹100 డెలివరీ మరియు షిప్పింగ్ ఛార్జీ)</span>":" <span style='color:#666;font-size:13px;font-weight:normal;'>(+ ₹100 Delivery & Shipping Fee)</span>");
     }
     
     document.getElementById("detailsPopup").style.display = "flex";
@@ -782,32 +845,32 @@ function submitOrder(){
 
     // REQUIRED CHECK
     if(!name || !phone || !address || !state || !pincode || !email){
-        alert("Please fill all details");
+        alert(currentLanguage==="te"?"దయచేసి అన్ని వివరాలను నమోదు చేయండి":"Please fill all details");
         return;
     }
 
     // INDIAN MOBILE VALIDATION
     if(!/^[6-9]\d{9}$/.test(phone)){
-        alert("Enter valid Indian mobile number");
+        alert(currentLanguage==="te"?"చెల్లుబాటు అయ్యే భారతీయ మొబైల్ నంబర్ నమోదు చేయండి":"Enter valid Indian mobile number");
         return;
     }
 
     // INDIAN PINCODE VALIDATION
     if(!/^[1-9][0-9]{5}$/.test(pincode)){
-        alert("Enter valid Indian PIN code");
+        alert(currentLanguage==="te"?"చెల్లుబాటు అయ్యే భారతీయ పిన్ కోడ్ నమోదు చేయండి":"Enter valid Indian PIN code");
         return;
     }
 
     // EXTRA INDIA CHECK
     const firstDigit = parseInt(pincode[0]);
     if(firstDigit < 1 || firstDigit > 8){
-        alert("Enter valid Indian PIN code");
+        alert(currentLanguage==="te"?"చెల్లుబాటు అయ్యే భారతీయ పిన్ కోడ్ నమోదు చేయండి":"Enter valid Indian PIN code");
         return;
     }
 
     // ADDRESS CHECK
     if(address.length < 10){
-        alert("Please enter complete address");
+        alert(currentLanguage==="te"?"దయచేసి పూర్తి చిరునామా నమోదు చేయండి":"Please enter complete address");
         return;
     }
 
@@ -821,7 +884,7 @@ function submitOrder(){
     ];
 
     if(!indianStates.some(s => s.toLowerCase() === state.toLowerCase())){
-        alert("Enter valid Indian state");
+        alert(currentLanguage==="te"?"చెల్లుబాటు అయ్యే భారతీయ రాష్ట్రాన్ని ఎంచుకోండి":"Enter valid Indian state");
         return;
     }
 
