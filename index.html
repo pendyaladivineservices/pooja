@@ -318,6 +318,10 @@ header{
     font-weight:bold;
     margin:2px 0 0;
 }
+.event-card{grid-template-columns:minmax(0,1fr);text-align:left;margin:16px auto}
+.event-card .karthika-actions{align-items:flex-start}
+.event-card .karthika-options{flex-wrap:wrap}
+@media(max-width:600px){.event-card .karthika-actions{align-items:center}}
 @media(max-width:600px){
     .karthika-card{
         grid-template-columns:1fr;
@@ -331,6 +335,36 @@ header{
     .karthika-options label{font-size:13px}
     .karthika-actions{justify-content:center}
     .karthika-actions .btn{min-width:140px;flex:1}
+}
+
+
+.package-card .package-mark{
+    font-size:48px;
+    line-height:1.35;
+    text-align:center;
+    color:#8B0000;
+    align-self:center;
+}
+.package-original-line{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:10px 0;
+}
+.package-discount{
+    color:#16803c;
+    font-weight:bold;
+}
+.package-card .karthika-actions{
+    align-items:center;
+}
+.package-card .karthika-actions .btn{
+    min-width:190px;
+}
+@media(max-width:600px){
+    .package-card .package-mark{font-size:38px}
 }
 
 </style>
@@ -528,7 +562,7 @@ Pooja Services
     <div class="service-card">
       <div class="card-content">
         <h3>Kala Bhairava Abhishekam &amp; Pooja (Single)</h3>
-        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Bade Devkali Mata Temple, Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
         <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
         <div class="price">₹801</div>
       </div>
@@ -540,7 +574,7 @@ Pooja Services
     <div class="service-card">
       <div class="card-content">
         <h3>Kala Bhairava Abhishekam &amp; Pooja (Couple)</h3>
-        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Bade Devkali Mata Temple, Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
         <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
         <div class="price">₹1116</div>
       </div>
@@ -552,7 +586,7 @@ Pooja Services
     <div class="service-card">
       <div class="card-content">
         <h3>Kala Bhairava Abhishekam &amp; Pooja (Family)</h3>
-        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Bade Devkali Mata Temple, Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
         <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
         <div class="price">₹1401</div>
       </div>
@@ -566,37 +600,129 @@ Pooja Services
  -->
 
 <!-- =====================================================
-     Karthika Masa Shivaratri – Rudrabhishekam
+     DECEMBER SPECIAL POOJA SERVICES
 ===================================================== -->
+
 <div class="slider-wrapper karthika-week">
-  <h2 class="section-title" data-i18n="karthikaTitle">Karthika Masa Shivaratri – Rudrabhishekam</h2>
+  <h2 class="section-title" data-i18n="decemberPoojasTitle">Margashira Masa Special Poojas</h2>
 
-  <div class="service-card karthika-card">
-    <img class="karthika-image" src="Images/poojas/sivabhi.png" alt="Rudrabhishekam">
-
+  <div class="service-card karthika-card event-card">
     <div class="card-content">
-      <p class="desc" data-i18n="karthikaDescription">
-        Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
-      </p>
-      <p class="karthika-meta"><b data-i18n="fourthSomavaram">4th Karthika Somavaram</b> | <b data-i18n="dateLabel">Date:</b> 07/12/2026</p>
-
-      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category" data-i18n-aria="selectCategory">
-        <label><input type="radio" name="karthikaType" value="Single" checked> <span data-i18n="single">Single</span></label>
-        <label><input type="radio" name="karthikaType" value="Couple"> <span data-i18n="couple">Couple</span></label>
-        <label><input type="radio" name="karthikaType" value="Family"> <span data-i18n="family">Family</span></label>
+      <h3 data-i18n="subrahmanyaTitle">Subrahmanya Shashti Abhishekam &amp; Pooja</h3>
+      <p class="desc" data-i18n="subrahmanyaDescription">Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 15/12/2026</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType007" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType007" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType007" value="Family"> <span data-i18n="family">Family</span></label>
       </div>
-
       <div class="karthika-actions">
-        <span id="karthikaPrice" class="price karthika-price" aria-live="polite">₹801</span>
-        <button class="btn" id="karthikaBookButton" type="button"
-          data-pooja-id="POOJA_007" onclick="openSelectedKarthikaBooking(this)">
-          <span data-i18n="bookNow">Book Now</span>
-        </button>
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_007" onclick="openSelectedEventBooking(this,'POOJA_007','Subrahmanya Shashti Abhishekam & Pooja')"><span data-i18n="bookNow">Book Now</span></button>
       </div>
     </div>
   </div>
-</div>
 
+  <div class="service-card karthika-card event-card">
+    <div class="card-content">
+      <h3 data-i18n="vishnuTitle">Vaikunta Ekadashi – Vishnu Saligrama Pooja</h3>
+      <p class="desc" data-i18n="vishnuDescription">Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 20/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType015" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType015" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType015" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_015" onclick="openSelectedEventBooking(this,'POOJA_015','Vaikunta Ekadashi – Vishnu Saligrama Pooja')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card karthika-card event-card">
+    <div class="card-content">
+      <h3 data-i18n="nandiTitle">Nandi Abhishekam</h3>
+      <p class="desc" data-i18n="nandiDescription">Nandi Abhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 21/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType016" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType016" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType016" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_016" onclick="openSelectedEventBooking(this,'POOJA_016','Nandi Abhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card karthika-card event-card">
+    <div class="card-content">
+      <h3 data-i18n="arudraTitle">Arudra Nakshatra Rudrabhishekam</h3>
+      <p class="desc" data-i18n="arudraDescription">Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 24/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType017" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType017" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType017" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_017" onclick="openSelectedEventBooking(this,'POOJA_017','Arudra Nakshatra Rudrabhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+</div>  <div class="service-card karthika-card event-card">
+    <div class="card-content">
+      <h3 data-i18n="januaryCombinedTitle">Masa Shivaratri / Pradosha Vratham – Rudrabhishekam &amp; Nandi Abhishekam</h3>
+      <p class="desc" data-i18n="januaryCombinedDescription">Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 05/01/2027 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType018" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType018" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType018" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_018" onclick="openSelectedEventBooking(this,'POOJA_018','Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+<!-- =====================================================
+     MARGASHIRA MASA COMPLETE POOJA PACKAGE
+===================================================== -->
+<div class="service-card karthika-card event-card package-card">
+  <div class="package-mark" aria-hidden="true">🕉️</div>
+  <div class="card-content">
+    <h3 data-i18n="packageTitle">Margashira Masa Complete Pooja Package</h3>
+    <p class="desc" data-i18n="packageDescription">
+      Includes all five special poojas: 15/12/2026 – Subrahmanya Shashti Abhishekam & Pooja; 20/12/2026 – Vaikunta Ekadashi Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.
+    </p>
+    <p class="desc package-original-line">
+      <span data-i18n="originalPackageTotal">Regular total:</span>
+      <s id="packageOriginalPrice">₹4,005</s>
+      <strong class="package-discount" data-i18n="packageDiscount">25% Package Discount</strong>
+    </p>
+    <div class="karthika-options" role="radiogroup" aria-label="Select package category">
+      <label><input type="radio" name="packageType019" value="Single" checked> <span data-i18n="single">Single</span></label>
+      <label><input type="radio" name="packageType019" value="Couple"> <span data-i18n="couple">Couple</span></label>
+      <label><input type="radio" name="packageType019" value="Family"> <span data-i18n="family">Family</span></label>
+    </div>
+    <div class="karthika-actions">
+      <span class="desc" data-i18n="packagePayable">Package price after 25% discount:</span>
+      <span id="packageFinalPrice" class="price karthika-price" aria-live="polite">₹3,004</span>
+      <button class="btn" type="button" data-pooja-id="POOJA_019" onclick="openSelectedPackageBooking(this)">
+        <span data-i18n="bookPackage">Book Complete Package</span>
+      </button>
+    </div>
+  </div>
+</div>
 
 </div> <!-- End shared Pooja Services frame -->
 
@@ -792,9 +918,24 @@ let currentLanguage = "en";
 const languageText = {
   en: {
     navPoojas:"Poojas", navAstrology:"Astrology", navProducts:"Products",
-    poojaServices:"Pooja Services", karthikaTitle:"Karthika Masa Shivaratri – Rudrabhishekam",
-    karthikaDescription:"Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
-    fourthSomavaram:"4th Karthika Somavaram", dateLabel:"Date:", selectCategory:"Select pooja category",
+    poojaServices:"Pooja Services", decemberPoojasTitle:"Margashira Masa Special Poojas",
+    subrahmanyaTitle:"Subrahmanya Shashti Abhishekam & Pooja",
+    subrahmanyaDescription:"Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.",
+    vishnuTitle:"Vaikunta Ekadashi – Vishnu Saligrama Pooja",
+    vishnuDescription:"Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    nandiTitle:"Nandi Abhishekam",
+    nandiDescription:"Nandi Abhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    arudraTitle:"Arudra Nakshatra Rudrabhishekam",
+    arudraDescription:"Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    januaryCombinedTitle:"Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam",
+    januaryCombinedDescription:"Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.",
+    packageTitle:"Margashira Masa Complete Pooja Package",
+    packageDescription:"This complete package includes all five special poojas: 15/12/2026 – Subrahmanya Shashti Abhishekam & Pooja; 20/12/2026 – Vaikunta Ekadashi – Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.",
+    originalPackageTotal:"Regular total:",
+    packageDiscount:"25% Package Discount",
+    packagePayable:"Package price after 25% discount:",
+    bookPackage:"Book Complete Package",
+    dateLabel:"Date:", selectCategory:"Select pooja category",
     single:"Single", couple:"Couple", family:"Family", bookNow:"Book Now",
     bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
     name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
@@ -804,9 +945,24 @@ const languageText = {
   },
   te: {
     navPoojas:"పూజలు", navAstrology:"జ్యోతిష్యం", navProducts:"ఉత్పత్తులు",
-    poojaServices:"పూజా సేవలు", karthikaTitle:"కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం",
-    karthikaDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో రుద్రాభిషేకం నిర్వహించబడుతుంది.",
-    fourthSomavaram:"4వ కార్తీక సోమవారం", dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
+    poojaServices:"పూజా సేవలు", decemberPoojasTitle:"మార్గశిర మాస ప్రత్యేక పూజలు",
+    subrahmanyaTitle:"సుబ్రహ్మణ్య షష్ఠి అభిషేకం మరియు పూజ",
+    subrahmanyaDescription:"ద్రాక్షారామం సమీపంలో మీ గోత్రనామ సంకల్పంతో సుబ్రహ్మణ్య స్వామి అభిషేకం మరియు పూజ నిర్వహించబడుతుంది.",
+    vishnuTitle:"వైకుంఠ ఏకాదశి – విష్ణు సాలగ్రామ పూజ",
+    vishnuDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో విష్ణు సాలగ్రామ శిలా పూజ నిర్వహించబడుతుంది.",
+    nandiTitle:"నంది అభిషేకం",
+    nandiDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో నంది అభిషేకం నిర్వహించబడుతుంది.",
+    arudraTitle:"ఆరుద్ర నక్షత్ర రుద్రాభిషేకం",
+    arudraDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో రుద్రాభిషేకం నిర్వహించబడుతుంది.",
+    januaryCombinedTitle:"మాస శివరాత్రి / ప్రదోష వ్రతం – రుద్రాభిషేకం మరియు నంది అభిషేకం",
+    januaryCombinedDescription:"మాస శివరాత్రి / ప్రదోష వ్రతం సందర్భంగా రుద్రాభిషేకంతో పాటు నంది అభిషేకం కూడా కలిపి అయోధ్యలో మీ గోత్రనామ సంకల్పంతో నిర్వహించబడుతుంది.",
+    packageTitle:"మార్గశిర మాస సంపూర్ణ పూజా ప్యాకేజ్",
+    packageDescription:"ఈ ప్యాకేజ్‌లో ఐదు ప్రత్యేక పూజలు ఉంటాయి: 15/12/2026 – సుబ్రహ్మణ్య షష్ఠి అభిషేకం మరియు పూజ; 20/12/2026 – వైకుంఠ ఏకాదశి విష్ణు సాలగ్రామ పూజ; 21/12/2026 – నంది అభిషేకం; 24/12/2026 – ఆరుద్ర నక్షత్ర రుద్రాభిషేకం; 05/01/2027 – మాస శివరాత్రి / ప్రదోష వ్రతం రుద్రాభిషేకం మరియు నంది అభిషేకం.",
+    originalPackageTotal:"అసలు మొత్తం:",
+    packageDiscount:"25% ప్యాకేజ్ డిస్కౌంట్",
+    packagePayable:"25% తగ్గింపు తర్వాత ప్యాకేజ్ ధర:",
+    bookPackage:"పూర్తి ప్యాకేజ్ బుక్ చేయండి",
+    dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
     single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి",
     bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
     name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
@@ -923,7 +1079,7 @@ Email appears 4 times
 → 12%
 
 Email appears 5 or more times
-→ 15%
+→ 12%
 
 IMPORTANT:
 The current booking is NOT added to the count.
@@ -947,7 +1103,12 @@ const BOOKING_STATUS = {
     "POOJA_011": true,
     "POOJA_012": false,
     "POOJA_013": true,
-    "POOJA_014": true
+    "POOJA_014": true,
+    "POOJA_015": true,
+    "POOJA_016": true,
+    "POOJA_017": true,
+    "POOJA_018": true,
+    "POOJA_019": true
 };
 
 
@@ -1165,7 +1326,7 @@ function getOfferDiscount(
         ![
              "POOJA_003","POOJA_004","POOJA_005",
              "POOJA_006","POOJA_007",
-             "POOJA_009","POOJA_010","POOJA_011","POOJA_014"].includes(poojaId)
+             "POOJA_009","POOJA_010","POOJA_011","POOJA_014","POOJA_015","POOJA_016","POOJA_017","POOJA_018"].includes(poojaId)
     ){
 
         return 0;
@@ -1208,7 +1369,7 @@ function getOfferDiscount(
 
     if(bookingCount >= 5){
 
-        return poojaId === "POOJA_014" ? 12 : 15;
+        return 12;
 
     }
 
@@ -1284,41 +1445,73 @@ function showBookingClosedMessage(
 
 
 /* =====================================================
-   KARTHIKA SINGLE-CARD PRICING
+   EVENT CARD PRICING
 ===================================================== */
 
-function getSelectedKarthikaType(){
-    const selected = document.querySelector('input[name="karthikaType"]:checked');
+function getSelectedEventType(card){
+    const selected = card.querySelector('input[type="radio"]:checked');
     return selected ? selected.value : "Single";
 }
 
-function getKarthikaPrice(type){
-    const prices = {
-        "Single": "801",
-        "Couple": "1116",
-        "Family": "1401"
-    };
+function getEventPrice(type){
+    const prices = {"Single":"801","Couple":"1116","Family":"1401"};
     return prices[type] || "801";
 }
 
-function updateKarthikaPrice(){
-    const type = getSelectedKarthikaType();
-    const priceElement = document.getElementById("karthikaPrice");
-    if(priceElement){
-        priceElement.textContent = "₹" + getKarthikaPrice(type);
-    }
+function updateEventCardPrice(card){
+    const type = getSelectedEventType(card);
+    const priceElement = card.querySelector(".event-price");
+    if(priceElement) priceElement.textContent = "₹" + getEventPrice(type);
 }
 
-function openSelectedKarthikaBooking(btn){
-    const type = getSelectedKarthikaType();
-    updateKarthikaPrice();
+function openSelectedEventBooking(btn, poojaId, poojaName){
+    const card = btn.closest(".event-card");
+    const type = getSelectedEventType(card);
+    updateEventCardPrice(card);
+    openPoojaPopup(btn, type, poojaName, poojaId);
+}
 
-    openPoojaPopup(
-        btn,
-        type,
-        "Karthika Masa Shivaratri – Rudrabhishekam",
-        "POOJA_007"
-    );
+
+/* =====================================================
+   MARGASHIRA COMPLETE PACKAGE PRICING
+===================================================== */
+
+function getPackageOriginalTotal(type){
+    const totals = {
+        "Single": 4005,
+        "Couple": 5580,
+        "Family": 7005
+    };
+    return totals[type] || totals["Single"];
+}
+
+function getPackageDiscountedTotal(type){
+    return Math.round(getPackageOriginalTotal(type) * 0.75);
+}
+
+function updatePackagePrice(card){
+    const type = getSelectedEventType(card);
+    const original = getPackageOriginalTotal(type);
+    const discounted = getPackageDiscountedTotal(type);
+    const originalElement = card.querySelector("#packageOriginalPrice");
+    const finalElement = card.querySelector("#packageFinalPrice");
+    if(originalElement) originalElement.textContent = "₹" + original.toLocaleString("en-IN");
+    if(finalElement) finalElement.textContent = "₹" + discounted.toLocaleString("en-IN");
+}
+
+function openSelectedPackageBooking(btn){
+    const card = btn.closest(".event-card");
+    const type = getSelectedEventType(card);
+    const packageName = currentLanguage === "te"
+        ? "మార్గశిర మాస సంపూర్ణ పూజా ప్యాకేజ్"
+        : "Margashira Masa Complete Pooja Package";
+
+    updatePackagePrice(card);
+    openPoojaPopup(btn, type, packageName, "POOJA_019");
+
+    // The payment calculation starts from the combined regular price;
+    // submitPoojaBooking applies the package's fixed 25% discount.
+    selectedPrice = String(getPackageOriginalTotal(type));
 }
 
 
@@ -1392,6 +1585,18 @@ function openPoojaPopup(
             .value =
             "Negative Energy Removal, Strength and Success";
 
+    }
+    else if(selectedPoojaId === "POOJA_015"){
+         document.getElementById("wish").value = "Vishnu Saligrama Pooja, Sri Maha Vishnu Blessings, Peace, Prosperity and Well-being";
+    }
+    else if(selectedPoojaId === "POOJA_019"){
+         document.getElementById("wish").value = "Margashira Masa Complete Pooja Package – Sankalpam for all five special poojas";
+    }
+    else if(selectedPoojaId === "POOJA_016"){
+         document.getElementById("wish").value = "Nandi Abhishekam, Lord Shiva's Blessings, Good Health, Peace and Well-being";
+    }
+    else if(selectedPoojaId === "POOJA_018"){
+         document.getElementById("wish").value = "Pradosha Vratham and Masa Shivaratri Rudrabhishekam, Nandi Abhishekam, Lord Shiva's Blessings, Good Health, Peace and Well-being";
     }
     else if(selectedPoojaId === "POOJA_014"){
 
@@ -1813,10 +2018,12 @@ function submitPoojaBooking(){
     */
 
     const discountPercent =
-        getOfferDiscount(
-            selectedPoojaId,
-            data.email
-        );
+        selectedPoojaId === "POOJA_019"
+            ? 25
+            : getOfferDiscount(
+                selectedPoojaId,
+                data.email
+            );
 
 
     if(discountPercent > 0){
@@ -1904,8 +2111,10 @@ function updateBookingButtons(){
                     isBookingOpen(poojaId)
                 ){
 
-                    btn.textContent =
-                        btn.hasAttribute("data-pooja-id") ? "Book Now" : "Book";
+                    if(poojaId !== "POOJA_019"){
+                        btn.textContent =
+                            btn.hasAttribute("data-pooja-id") ? "Book Now" : "Book";
+                    }
 
                     btn.disabled =
                         true;
@@ -1963,10 +2172,23 @@ document.addEventListener(
 
         updateBookingButtons();
 
-        document.querySelectorAll('input[name="karthikaType"]').forEach(function(radio){
-            radio.addEventListener("change", updateKarthikaPrice);
+        document.querySelectorAll('.event-card input[type="radio"]').forEach(function(radio){
+            radio.addEventListener("change", function(){
+                updateEventCardPrice(radio.closest(".event-card"));
+            });
         });
-        updateKarthikaPrice();
+        document.querySelectorAll(".event-card").forEach(function(card){
+            if(card.classList.contains("package-card")){
+                updatePackagePrice(card);
+            } else {
+                updateEventCardPrice(card);
+            }
+        });
+        document.querySelectorAll('input[name="packageType019"]').forEach(function(radio){
+            radio.addEventListener("change", function(){
+                updatePackagePrice(radio.closest(".package-card"));
+            });
+        });
 
         loadOfferEmails();
         loadKarthikaPackageEmails();
