@@ -319,6 +319,14 @@ header{
     margin:2px 0 0;
 }
 .event-card{grid-template-columns:minmax(0,1fr);text-align:left;margin:16px auto}
+.event-card .event-image{
+    display:block;
+    width:100px;
+    height:82px;
+    object-fit:contain;
+    margin:0 auto 8px;
+}
+.package-card .event-image{width:110px;height:90px}
 .event-card .karthika-actions{align-items:flex-start}
 .event-card .karthika-options{flex-wrap:wrap}
 @media(max-width:600px){.event-card .karthika-actions{align-items:center}}
@@ -607,6 +615,7 @@ Pooja Services
   <h2 class="section-title" data-i18n="decemberPoojasTitle">Margashira Masa Special Poojas</h2>
 
   <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/SubrahmanyaShashti.png" alt="Subrahmanya Shashti Pooja">
     <div class="card-content">
       <h3 data-i18n="subrahmanyaTitle">Subrahmanya Shashti Abhishekam &amp; Pooja</h3>
       <p class="desc" data-i18n="subrahmanyaDescription">Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.</p>
@@ -624,6 +633,7 @@ Pooja Services
   </div>
 
   <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/VishnuSaligrama.png" alt="Vishnu Saligrama Pooja">
     <div class="card-content">
       <h3 data-i18n="vishnuTitle">Vaikunta Ekadashi – Vishnu Saligrama Pooja</h3>
       <p class="desc" data-i18n="vishnuDescription">Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
@@ -641,6 +651,7 @@ Pooja Services
   </div>
 
   <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/NPC.jpeg" alt="Nandi Abhishekam">
     <div class="card-content">
       <h3 data-i18n="nandiTitle">Nandi Abhishekam</h3>
       <p class="desc" data-i18n="nandiDescription">Nandi Abhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
@@ -658,6 +669,7 @@ Pooja Services
   </div>
 
   <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/sivabhi.png" alt="Rudrabhishekam">
     <div class="card-content">
       <h3 data-i18n="arudraTitle">Arudra Nakshatra Rudrabhishekam</h3>
       <p class="desc" data-i18n="arudraDescription">Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
@@ -674,6 +686,7 @@ Pooja Services
     </div>
   </div>
 </div>  <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/sivabhi.png" alt="Masa Shivaratri and Pradosha Rudrabhishekam">
     <div class="card-content">
       <h3 data-i18n="januaryCombinedTitle">Masa Shivaratri / Pradosha Vratham – Rudrabhishekam &amp; Nandi Abhishekam</h3>
       <p class="desc" data-i18n="januaryCombinedDescription">Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.</p>
@@ -698,7 +711,7 @@ Pooja Services
      MARGASHIRA MASA COMPLETE POOJA PACKAGE
 ===================================================== -->
 <div class="service-card karthika-card event-card package-card">
-  <div class="package-mark" aria-hidden="true">🕉️</div>
+  <img class="event-image" src="Images/poojas/MargashiraCompletePackage.png" alt="Margashira Masa Complete Pooja Package">
   <div class="card-content">
     <h3 data-i18n="packageTitle">Margashira Masa Complete Pooja Package</h3>
     <p class="desc" data-i18n="packageDescription">
@@ -860,7 +873,7 @@ margin-bottom:6px;
 text-align:left;
 ">
 
-<span data-i18n="sankalpamHint">You can edit, replace, or add to this Sankalpam.</span>
+<span data-i18n="sankalpamHint">Please enter your Wish / Sankalpam.</span>
 
 </div>
 
@@ -940,7 +953,7 @@ const languageText = {
     bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
     name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
     wish:"Your Wish / Sankalpam", wishLabel:"Wish / Sankalpam (సంకల్పం / మీ కోరిక)",
-    sankalpamHint:"You can edit, replace, or add to this Sankalpam.", phone:"Phone Number", email:"Email ID",
+    sankalpamHint:"Please enter your Wish / Sankalpam.", phone:"Phone Number", email:"Email ID",
     proceedPayment:"Proceed to Payment", cancel:"Cancel"
   },
   te: {
@@ -966,7 +979,7 @@ const languageText = {
     single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి",
     bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
     name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
-    wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"ఈ సంకల్పాన్ని మార్చవచ్చు, భర్తీ చేయవచ్చు లేదా అదనంగా చేర్చవచ్చు.",
+    wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"దయచేసి మీ కోరిక / సంకల్పాన్ని మీరే నమోదు చేయండి.",
     phone:"ఫోన్ నంబర్", email:"ఈమెయిల్ ఐడీ", proceedPayment:"చెల్లింపుకు కొనసాగండి", cancel:"రద్దు చేయండి"
   }
 };
@@ -1573,48 +1586,8 @@ function openPoojaPopup(
     document.getElementById("popupTitle").innerText = popupPoojaName + " - " + popupType;
 
 
-    /* DEFAULT WISH / SANKALPAM */
-
-    if(
-        selectedPoojaId ===
-        "POOJA_003"
-    ){
-
-        document
-            .getElementById("wish")
-            .value =
-            "Negative Energy Removal, Strength and Success";
-
-    }
-    else if(selectedPoojaId === "POOJA_015"){
-         document.getElementById("wish").value = "Vishnu Saligrama Pooja, Sri Maha Vishnu Blessings, Peace, Prosperity and Well-being";
-    }
-    else if(selectedPoojaId === "POOJA_019"){
-         document.getElementById("wish").value = "Margashira Masa Complete Pooja Package – Sankalpam for all five special poojas";
-    }
-    else if(selectedPoojaId === "POOJA_016"){
-         document.getElementById("wish").value = "Nandi Abhishekam, Lord Shiva's Blessings, Good Health, Peace and Well-being";
-    }
-    else if(selectedPoojaId === "POOJA_018"){
-         document.getElementById("wish").value = "Pradosha Vratham and Masa Shivaratri Rudrabhishekam, Nandi Abhishekam, Lord Shiva's Blessings, Good Health, Peace and Well-being";
-    }
-    else if(selectedPoojaId === "POOJA_014"){
-
-        document
-            .getElementById("wish")
-            .value =
-            "Protection from Negative Influences and Drishti Dosha, Relief from Enemy Fears, Good Health, Well-being and Peace";
-
-    }
-    else{
-
-        document
-            .getElementById("wish")
-            .value =
-            "";
-
-    }
-
+    /* Keep Wish / Sankalpam empty for every booking. The customer enters it. */
+    document.getElementById("wish").value = "";
 
     document
         .getElementById("name2")
@@ -2082,83 +2055,36 @@ function submitPoojaBooking(){
 function updateBookingButtons(){
 
     document
-        .querySelectorAll(
-            ".service-card button.btn"
-        )
-        .forEach(
+        .querySelectorAll(".service-card button.btn, .event-card button.btn")
+        .forEach(btn => {
 
-            btn => {
+            const onclickText = btn.getAttribute("onclick") || "";
+            const match = onclickText.match(
+                /openPoojaPopup\(this,'[^']*','([^']*)','([^']*)'\)/
+            );
+            const poojaId = btn.getAttribute("data-pooja-id") || (match ? match[2] : "");
+            if(!poojaId) return;
 
-                const onclickText =
-                    btn.getAttribute("onclick") ||
-                    "";
+            const label = btn.querySelector('[data-i18n="bookNow"]') || btn;
 
-
-                const match =
-                    onclickText.match(
-                        /openPoojaPopup\(this,'[^']*','([^']*)','([^']*)'\)/
-                    );
-
-                const poojaId =
-                    btn.getAttribute("data-pooja-id") ||
-                    (match ? match[2] : "");
-
-                if(!poojaId)
-                    return;
-
-
-                if(
-                    isBookingOpen(poojaId)
-                ){
-
-                    if(poojaId !== "POOJA_019"){
-                        btn.textContent =
-                            btn.hasAttribute("data-pooja-id") ? "Book Now" : "Book";
-                    }
-
-                    btn.disabled =
-                        true;
-
-                    btn.style.pointerEvents =
-                        "auto";
-
-                    btn.style.opacity =
-                        "1";
-
-                    btn.style.background =
-                        "#ff6600";
-
-                    btn.style.cursor =
-                        "pointer";
-
-                }
-
-                else{
-
-                    btn.textContent =
-                        "Booking Closed";
-
-                    btn.disabled =
-                        false;
-
-                    btn.style.pointerEvents =
-                        "auto";
-
-                    btn.style.opacity =
-                        "0.65";
-
-                    btn.style.background =
-                        "#999";
-
-                    btn.style.cursor =
-                        "not-allowed";
-
-                }
-
+            if(isBookingOpen(poojaId)){
+                if(poojaId !== "POOJA_019") label.textContent = "Book Now";
+                btn.disabled = false;
+                btn.style.pointerEvents = "auto";
+                btn.style.opacity = "1";
+                btn.style.background = "#ff6600";
+                btn.style.cursor = "pointer";
+                btn.removeAttribute("aria-disabled");
+            } else {
+                label.textContent = "Booking Closed";
+                btn.disabled = true;
+                btn.style.pointerEvents = "none";
+                btn.style.opacity = "0.65";
+                btn.style.background = "#999";
+                btn.style.cursor = "not-allowed";
+                btn.setAttribute("aria-disabled", "true");
             }
-
-        );
-
+        });
 }
 
 
