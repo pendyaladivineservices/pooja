@@ -1,0 +1,2321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vaikunta Ekadashi – Vishnu Saligrama Pooja | Pendyala Divine</title>
+
+<style>
+
+/* Respect the hidden attribute for the staged Karthika pricing flow. */
+.karthika-actions [hidden]{
+    display:none !important;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#fff5e6;
+    text-align:center;
+}
+
+header{
+    background:#ff6600;
+    color:white;
+    padding:12px;
+}
+
+.header-content{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.logo{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    background:white;
+    padding:6px;
+}
+
+.title-main{
+    font-size:36px;
+    font-weight:bold;
+    margin:0;
+}
+
+.title-sub{
+    font-size:18px;
+    margin-top:5px;
+}
+
+.language-switcher{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:6px;
+    padding:8px 14px;
+    background:#fff5e6;
+}
+.language-switcher button{
+    border:1px solid #ff6600;
+    background:white;
+    color:#ff6600;
+    border-radius:18px;
+    padding:6px 13px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.language-switcher button.active{
+    background:#ff6600;
+    color:white;
+}
+
+.menu{
+    background:white;
+    padding:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#ff6600;
+    font-weight:bold;
+    font-size:15px;
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+@media (max-width:600px){
+
+    .menu{
+        justify-content:space-around;
+    }
+
+    .menu a{
+        font-size:13px;
+        padding:6px 8px;
+    }
+
+}
+
+.header-img{
+    width:100%;
+    height:auto;
+}
+
+.container{
+    padding:15px;
+}
+
+.section-card{
+    background:white;
+    margin:20px auto;
+    padding:15px;
+    border-radius:12px;
+    max-width:1100px;
+    box-shadow:0 0 10px rgba(0,0,0,0.12);
+}
+
+.section-title{
+    color:#8B0000;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.slider-wrapper{
+    position:relative;
+}
+
+.slider{
+    display:flex;
+    overflow-x:auto;
+    gap:15px;
+    padding:10px;
+    scroll-snap-type:x mandatory;
+    scroll-behavior:smooth;
+}
+
+.slider::-webkit-scrollbar{
+    display:none;
+}
+
+.arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:#ff6600;
+    color:white;
+    border:none;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    cursor:pointer;
+    z-index:5;
+}
+
+.arrow.left{
+    left:-10px;
+}
+
+.arrow.right{
+    right:-10px;
+}
+
+.service-card{
+    min-width:260px;
+    max-width:260px;
+    background:white;
+    border-radius:12px;
+    padding:12px;
+    box-shadow:0 0 8px rgba(0,0,0,0.10);
+    scroll-snap-align:start;
+    display:flex;
+    flex-direction:column;
+}
+
+.card-content{
+    flex:1;
+}
+
+.service-card h3{
+    font-size:16px;
+    margin:6px 0;
+}
+
+.desc{
+    font-size:13px;
+    line-height:1.5;
+    color:#333;
+}
+
+.price{
+    color:#cc0000;
+    font-size:22px;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+.service-card img{
+    width:100%;
+    max-width:170px;
+    height:auto;
+    object-fit:contain;
+    margin:8px auto;
+    border-radius:8px;
+}
+
+.card-footer{
+    margin-top:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+.btn{
+    background:#ff6600;
+    color:white;
+    padding:8px 16px;
+    border:none;
+    border-radius:6px;
+    font-size:14px;
+    cursor:pointer;
+    width:100%;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.btn:hover{
+    background:#e65c00;
+}
+
+@media (max-width:600px){
+
+    .service-card{
+        min-width:220px;
+        max-width:220px;
+    }
+
+}
+
+
+/* Compact, wide layout for the single active Karthika Masa pooja */
+.karthika-week{
+    padding:17px 10px;
+    margin:20px auto;
+}
+.karthika-card{
+    width:100%;
+    min-width:0;
+    max-width:none;
+    box-sizing:border-box;
+    display:grid;
+    grid-template-columns:190px minmax(0,1fr);
+    align-items:center;
+    gap:22px;
+    padding:20px;
+    text-align:left;
+}
+.karthika-card .karthika-image{
+    width:100%;
+    max-width:180px;
+    height:auto;
+    margin:0 auto;
+    object-fit:contain;
+}
+.karthika-card .card-content{min-width:0}
+.karthika-card h3{
+    color:#8B0000;
+    font-size:20px;
+    line-height:1.35;
+    margin:0 0 8px;
+}
+.karthika-card .desc{min-height:0;margin:5px 0}
+.karthika-card .karthika-meta{font-size:13px;color:#555;margin:8px 0 12px}
+.karthika-options{
+    display:flex;
+    align-items:center;
+    flex-wrap:nowrap;
+    gap:14px;
+    margin:14px 0 12px;
+}
+.karthika-options label{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    white-space:nowrap;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.karthika-options input{accent-color:#ff6600}
+.karthika-actions{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    margin-top:10px;
+}
+.karthika-actions .btn{width:auto;min-width:175px}
+.karthika-price{
+    display:block;
+    color:#cc0000;
+    font-size:23px;
+    font-weight:bold;
+    margin:2px 0 0;
+}
+.event-card{grid-template-columns:minmax(0,1fr);text-align:left;margin:16px auto}
+.event-card .event-image{
+    display:block;
+    width:100px;
+    height:82px;
+    object-fit:contain;
+    margin:0 auto 8px;
+}
+.package-card .event-image{width:110px;height:90px}
+.event-card .karthika-actions{align-items:flex-start}
+.event-card .karthika-options{flex-wrap:wrap}
+@media(max-width:600px){.event-card .karthika-actions{align-items:center}}
+@media(max-width:600px){
+    .karthika-card{
+        grid-template-columns:1fr;
+        gap:10px;
+        padding:15px;
+        text-align:center;
+    }
+    .karthika-card .karthika-image{max-width:125px}
+    .karthika-card h3{font-size:17px}
+    .karthika-options{justify-content:center;gap:12px}
+    .karthika-options label{font-size:13px}
+    .karthika-actions{justify-content:center}
+    .karthika-actions .btn{min-width:140px;flex:1}
+}
+
+
+.package-card .package-mark{
+    font-size:48px;
+    line-height:1.35;
+    text-align:center;
+    color:#8B0000;
+    align-self:center;
+}
+.package-original-line{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:10px 0;
+}
+.package-discount{
+    color:#16803c;
+    font-weight:bold;
+}
+.package-card .karthika-actions{
+    align-items:center;
+}
+.package-card .karthika-actions .btn{
+    min-width:190px;
+}
+@media(max-width:600px){
+    .package-card .package-mark{font-size:38px}
+}
+
+
+/* Dedicated, shareable Vaikunta Ekadashi service product page */
+body.product-page{background:#fff7ec;text-align:left}
+.product-page .container{max-width:1050px;margin:0 auto;padding:18px}
+.product-page #poojas{background:transparent;box-shadow:none;padding:0;margin:0 auto}
+.product-page #poojas > .section-title{display:none}
+.product-page .slider-wrapper.karthika-week{margin:0 auto;padding:0}
+.product-page .event-card:not(#vaikuntha-product){display:none !important}
+.product-page #vaikuntha-product{display:grid;width:100%;max-width:100%;box-sizing:border-box;grid-template-columns:minmax(260px,44%) minmax(0,1fr);gap:28px;padding:24px;text-align:left;align-items:center;border:1px solid #f0d7b8;box-shadow:0 8px 28px rgba(100,45,0,.12)}
+.product-page #vaikuntha-product .event-image{width:100%;height:360px;max-width:none;object-fit:contain;background:#fff9f0;border-radius:12px;padding:8px;box-sizing:border-box}
+.product-page #vaikuntha-product h3{font-size:28px;line-height:1.25;color:#7b210e;margin:0 0 14px}
+.product-page #vaikuntha-product .desc{font-size:16px;line-height:1.7}
+.product-page #vaikuntha-product .karthika-meta{font-size:16px;margin:18px 0;color:#5b3927}
+.product-page #vaikuntha-product .karthika-options{gap:18px;margin:22px 0}
+.product-page #vaikuntha-product .karthika-options label{font-size:16px}
+.product-page #vaikuntha-product .event-price{font-size:30px}
+.product-page #vaikuntha-product .karthika-actions{align-items:flex-start}
+.product-page #vaikuntha-product .btn{max-width:280px;padding:13px 20px;font-size:16px}
+.product-intro{max-width:900px;margin:18px auto 22px;text-align:center}
+.product-intro .eyebrow{color:#a34b12;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold}
+.product-intro h1{color:#7b210e;font-size:30px;line-height:1.25;margin:8px 0}
+.product-intro p{color:#5b4a3d;font-size:16px;line-height:1.65;margin:8px auto;max-width:760px}
+.product-highlights{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px auto 0}
+.product-highlights span{background:#fff;border:1px solid #efd8bd;border-radius:24px;padding:8px 14px;color:#684126;font-size:14px}
+.product-note{max-width:900px;margin:16px auto 28px;padding:15px 18px;background:#fff;border-left:4px solid #ff6600;border-radius:8px;color:#554234;line-height:1.6}
+.product-page .divine-footer{text-align:center}
+@media(max-width:700px){
+ .product-page #vaikuntha-product{grid-template-columns:1fr;gap:14px;padding:16px}
+ .product-page #vaikuntha-product .event-image{height:250px}
+ .product-page #vaikuntha-product h3{font-size:22px}
+ .product-page #vaikuntha-product .desc{font-size:14px}
+ .product-page #vaikuntha-product .karthika-actions{align-items:center}
+ .product-page #vaikuntha-product .btn{max-width:none}
+ .product-intro h1{font-size:24px}
+}
+
+</style>
+
+
+<meta name="description" content="Book Vaikunta Ekadashi Vishnu Saligrama Pooja at Ayodhya on 20 December 2026 with your Gotra Nama Sankalpam. Choose Single, Couple or Family booking." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Vaikunta Ekadashi – Vishnu Saligrama Pooja | Pendyala Divine" />
+<meta property="og:description" content="20 December 2026 · Ayodhya · Book with your Gotra Nama Sankalpam." />
+<meta property="og:url" content="https://pendyaladivine.com/vaikunta-ekadashi-vishnu-saligrama-pooja.html" />
+<meta property="og:image" content="https://pendyaladivine.com/Images/poojas/Saligrama.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Vaikunta Ekadashi – Vishnu Saligrama Pooja",
+  "serviceType": "Vishnu Saligrama Pooja",
+  "provider": {"@type": "Organization", "name": "Pendyala Divine Services", "url": "https://pendyaladivine.com"},
+  "areaServed": "Ayodhya",
+  "description": "Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya on 20 December 2026.",
+  "offers": [
+    {"@type":"Offer","price":"801","priceCurrency":"INR","name":"Single"},
+    {"@type":"Offer","price":"1116","priceCurrency":"INR","name":"Couple"},
+    {"@type":"Offer","price":"1401","priceCurrency":"INR","name":"Family"}
+  ]
+}
+</script>
+
+</head>
+
+<body class="product-page">
+
+<header>
+
+<div class="header-content">
+
+<img src="icon.PNG" class="logo">
+
+<div>
+
+<p class="title-main">
+PENDYALA
+</p>
+
+<p class="title-sub">
+DIVINE SERVICES
+</p>
+
+</div>
+
+</div>
+
+</header>
+
+<div class="language-switcher" aria-label="Language selection">
+  <button type="button" id="langEnglish" class="active" onclick="setLanguage('en')">English</button>
+  <button type="button" id="langTelugu" onclick="setLanguage('te')">తెలుగు</button>
+</div>
+
+<div class="menu">
+
+<a href="index.html#poojas">All Poojas</a>
+
+<a href="astrology.html" data-i18n="navAstrology">
+Astrology
+</a>
+<a href="products.html" data-i18n="navProducts">
+Products
+</a>
+
+</div>
+
+
+<div class="container">
+
+<div class="product-intro">
+  <div class="eyebrow">Pendyala Divine Services · Special Pooja Booking</div>
+  <h1>Vaikunta Ekadashi – Vishnu Saligrama Pooja</h1>
+  <p>Participate in the sacred Vishnu Saligrama Shila Pooja with your Gotra Nama Sankalpam.</p>
+  <div class="product-highlights">
+    <span>📅 20 December 2026</span>
+    <span>📍 Ayodhya</span>
+    <span>🙏 Gotra Nama Sankalpam</span>
+  </div>
+</div>
+
+
+
+<!-- =====================================================
+     POOJA SERVICES
+===================================================== -->
+
+<div id="poojas" class="section-card">
+
+<h2 class="section-title" data-i18n="poojaServices">
+Pooja Services
+</h2>
+
+
+<!-- =====================================================
+     SHANI TRAYODASHI SPECIAL HANUMAN POOJA
+===================================================== -->
+<!-- <div class="slider-wrapper">
+  <h2 class="section-title">Shani Trayodashi Special Hanuman Pooja</h2>
+  <div class="slider">
+
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Hanuman Abhishekam &amp; Tamalapaku Pooja (Single)</h3>
+        <p class="desc">Hanuman Abhishekam and Tamalapaku Pooja will be performed with your Gotra Nama Sankalpam at Bade Hanuman Temple, on the banks of the Sarayu River, Ayodhya.</p>
+        <p class="desc"><b>Benefits:</b> Seek Lord Hanuman’s blessings for Shani Dosha Nivaranam, courage, protection, peace of mind and strength to overcome obstacles.</p>
+        <p class="desc"><b>Date:</b> 07/11/2026</p>
+        <div class="price">₹801</div>
+      </div>
+      <div class="card-footer">
+        <button class="btn" onclick="openPoojaPopup(this,'Single','Hanuman Abhishekam & Tamalapaku Pooja','POOJA_013')">
+          Book
+        </button>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Hanuman Abhishekam &amp; Tamalapaku Pooja (Couple)</h3>
+        <p class="desc">Hanuman Abhishekam and Tamalapaku Pooja will be performed with your Gotra Nama Sankalpam at Bade Hanuman Temple, on the banks of the Sarayu River, Ayodhya.</p>
+        <p class="desc"><b>Benefits:</b> Seek Lord Hanuman’s blessings for Shani Dosha Nivaranam, courage, protection, peace of mind and strength to overcome obstacles.</p>
+        <p class="desc"><b>Date:</b> 07/11/2026</p>
+        <div class="price">₹1116</div>
+      </div>
+      <div class="card-footer">
+        <button class="btn" onclick="openPoojaPopup(this,'Couple','Hanuman Abhishekam & Tamalapaku Pooja','POOJA_013')">
+          Book
+        </button>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Hanuman Abhishekam &amp; Tamalapaku Pooja (Family)</h3>
+        <p class="desc">Hanuman Abhishekam and Tamalapaku Pooja will be performed with your Gotra Nama Sankalpam at Bade Hanuman Temple, on the banks of the Sarayu River, Ayodhya.</p>
+        <p class="desc"><b>Benefits:</b> Seek Lord Hanuman’s blessings for Shani Dosha Nivaranam, courage, protection, peace of mind and strength to overcome obstacles.</p>
+        <p class="desc"><b>Date:</b> 07/11/2026</p>
+        <div class="price">₹1401</div>
+      </div>
+      <div class="card-footer">
+        <button class="btn" onclick="openPoojaPopup(this,'Family','Hanuman Abhishekam & Tamalapaku Pooja','POOJA_013')">
+          Book
+        </button>
+      </div>
+    </div>
+
+  </div>
+</div> -->
+
+
+<!-- =====================================================
+     First Karthika Somavaram – Rudrabhishekam
+===================================================== -->
+<!-- <div class="slider-wrapper">
+  <h2 class="section-title">First Karthika Somavaram – Rudrabhishekam</h2>
+  <div class="slider">
+    
+<div class="service-card">
+  <div class="card-content">
+    <h3>Karthika Somavaram 1 – Rudrabhishekam (Single)</h3>
+    <p class="desc">
+      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
+    </p>
+    <p class="desc">
+      <b>Date:</b> 16/11/2026
+    </p>
+    <div class="price">₹801</div>
+  </div>
+  <div class="card-footer">
+    <img src="Images/poojas/sivabhi.png">
+    <button class="btn" onclick="openPoojaPopup(this,'Single','Karthika Somavaram 1 – Rudrabhishekam','POOJA_004')">
+      Book
+    </button>
+  </div>
+</div>
+
+<div class="service-card">
+  <div class="card-content">
+    <h3>Karthika Somavaram 1 – Rudrabhishekam (Couple)</h3>
+    <p class="desc">
+      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
+    </p>
+    <p class="desc">
+      <b>Date:</b> 16/11/2026
+    </p>
+    <div class="price">₹1116</div>
+  </div>
+  <div class="card-footer">
+    <img src="Images/poojas/sivabhi.png">
+    <button class="btn" onclick="openPoojaPopup(this,'Couple','Karthika Somavaram 1 – Rudrabhishekam','POOJA_004')">
+      Book
+    </button>
+  </div>
+</div>
+
+<div class="service-card">
+  <div class="card-content">
+    <h3>Karthika Somavaram 1 – Rudrabhishekam (Family)</h3>
+    <p class="desc">
+      Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.
+    </p>
+    <p class="desc">
+      <b>Date:</b> 16/11/2026
+    </p>
+    <div class="price">₹1401</div>
+  </div>
+  <div class="card-footer">
+    <img src="Images/poojas/sivabhi.png">
+    <button class="btn" onclick="openPoojaPopup(this,'Family','Karthika Somavaram 1 – Rudrabhishekam','POOJA_004')">
+      Book
+    </button>
+  </div>
+</div>
+
+  </div>
+</div>-->
+
+<!-- =====================================================
+     KALA BHAIRAVA JAYANTHI SPECIAL POOJA
+===================================================== -->
+<!-- <div class="slider-wrapper">
+  <h2 class="section-title">Kala Bhairava Jayanthi Special Pooja</h2>
+  <div class="slider">
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Kala Bhairava Abhishekam &amp; Pooja (Single)</h3>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
+        <div class="price">₹801</div>
+      </div>
+      <div class="card-footer">
+        <img src="Images/poojas/KalaBhairava.png">
+        <button class="btn" onclick="openPoojaPopup(this,'Single','Kala Bhairava Abhishekam & Pooja','POOJA_014')">Book</button>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Kala Bhairava Abhishekam &amp; Pooja (Couple)</h3>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
+        <div class="price">₹1116</div>
+      </div>
+      <div class="card-footer">
+        <img src="Images/poojas/KalaBhairava.png">
+        <button class="btn" onclick="openPoojaPopup(this,'Couple','Kala Bhairava Abhishekam & Pooja','POOJA_014')">Book</button>
+      </div>
+    </div>
+    <div class="service-card">
+      <div class="card-content">
+        <h3>Kala Bhairava Abhishekam &amp; Pooja (Family)</h3>
+        <p class="desc">Kala Bhairava Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam to Lord Kala Bhairava at Ayodhya — the Kuladevata temple of Lord Shri Rama.</p>
+        <p class="desc"><b>Seek the divine blessings of Lord Kala Bhairava for:</b> protection from negative influences and drishti dosha, relief from fears and adversities caused by enemies, courage, peace of mind, good health and well-being.</p>
+        <div class="price">₹1401</div>
+      </div>
+      <div class="card-footer">
+        <img src="Images/poojas/KalaBhairava.png">
+        <button class="btn" onclick="openPoojaPopup(this,'Family','Kala Bhairava Abhishekam & Pooja','POOJA_014')">Book</button>
+      </div>
+    </div>
+  </div>
+</div>
+ -->
+
+<!-- =====================================================
+     DECEMBER SPECIAL POOJA SERVICES
+===================================================== -->
+
+<div class="slider-wrapper karthika-week">
+  <h2 class="section-title" data-i18n="decemberPoojasTitle">Margashira Masa Special Poojas</h2>
+
+  <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/shashti.png" alt="Subrahmanya Shashti Pooja">
+    <div class="card-content">
+      <h3 data-i18n="subrahmanyaTitle">Subrahmanya Shashti Abhishekam &amp; Pooja</h3>
+      <p class="desc" data-i18n="subrahmanyaDescription">Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 15/12/2026</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType007" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType007" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType007" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_007" disabled aria-disabled="true" style="background:#999;opacity:0.65;cursor:not-allowed;pointer-events:none;"><span data-i18n="bookingClosed">Booking Closed</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="vaikuntha-product" class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/Saligrama.png" alt="Vishnu Saligrama Pooja">
+    <div class="card-content">
+      <h3 data-i18n="vishnuTitle">Vaikunta Ekadashi – Vishnu Saligrama Pooja</h3>
+      <p class="desc" data-i18n="vishnuDescription">Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 20/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType015" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType015" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType015" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_015" onclick="openSelectedEventBooking(this,'POOJA_015','Vaikunta Ekadashi – Vishnu Saligrama Pooja')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/nandi.jpg" alt="Nandi Abhishekam">
+    <div class="card-content">
+      <h3 data-i18n="nandiTitle">Nandi Abhishekam</h3>
+      <p class="desc" data-i18n="nandiDescription">Nandi Abhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 21/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType016" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType016" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType016" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_016" onclick="openSelectedEventBooking(this,'POOJA_016','Nandi Abhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/sivabhi.png" alt="Rudrabhishekam">
+    <div class="card-content">
+      <h3 data-i18n="arudraTitle">Arudra Nakshatra Rudrabhishekam</h3>
+      <p class="desc" data-i18n="arudraDescription">Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 24/12/2026 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType017" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType017" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType017" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_017" onclick="openSelectedEventBooking(this,'POOJA_017','Arudra Nakshatra Rudrabhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+</div>  <div class="service-card karthika-card event-card">
+    <img class="event-image" src="Images/poojas/sivabhi.png" alt="Masa Shivaratri and Pradosha Rudrabhishekam">
+    <div class="card-content">
+      <h3 data-i18n="januaryCombinedTitle">Masa Shivaratri / Pradosha Vratham – Rudrabhishekam &amp; Nandi Abhishekam</h3>
+      <p class="desc" data-i18n="januaryCombinedDescription">Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.</p>
+      <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 05/01/2027 | Ayodhya</p>
+      <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
+        <label><input type="radio" name="eventType018" value="Single" checked> <span data-i18n="single">Single</span></label>
+        <label><input type="radio" name="eventType018" value="Couple"> <span data-i18n="couple">Couple</span></label>
+        <label><input type="radio" name="eventType018" value="Family"> <span data-i18n="family">Family</span></label>
+      </div>
+      <div class="karthika-actions">
+        <span class="price karthika-price event-price" aria-live="polite">₹801</span>
+        <button class="btn" type="button" data-pooja-id="POOJA_018" onclick="openSelectedEventBooking(this,'POOJA_018','Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam')"><span data-i18n="bookNow">Book Now</span></button>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+<!-- =====================================================
+     MARGASHIRA MASA COMPLETE POOJA PACKAGE
+===================================================== -->
+<div class="service-card karthika-card event-card package-card">
+  <img class="event-image" src="Images/poojas/mpack.png" alt="Margashira Masa Complete Pooja Package">
+  <div class="card-content">
+    <h3 data-i18n="packageTitle">Margashira Masa Complete Pooja Package</h3>
+    <p class="desc" data-i18n="packageDescription">
+      Includes all five special poojas: 15/12/2026 – Subrahmanya Shashti Abhishekam & Pooja; 20/12/2026 – Vaikunta Ekadashi Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.
+    </p>
+    <p class="desc package-original-line">
+      <span data-i18n="originalPackageTotal">Regular total:</span>
+      <s id="packageOriginalPrice">₹3,204</s>
+      <strong class="package-discount" data-i18n="packageDiscount">25% Package Discount</strong>
+    </p>
+    <div class="karthika-options" role="radiogroup" aria-label="Select package category">
+      <label><input type="radio" name="packageType019" value="Single" checked> <span data-i18n="single">Single</span></label>
+      <label><input type="radio" name="packageType019" value="Couple"> <span data-i18n="couple">Couple</span></label>
+      <label><input type="radio" name="packageType019" value="Family"> <span data-i18n="family">Family</span></label>
+    </div>
+    <div class="karthika-actions">
+      <span class="desc" data-i18n="packagePayable">Package price after 25% discount:</span>
+      <span id="packageFinalPrice" class="price karthika-price" aria-live="polite">₹2,403</span>
+      <button class="btn" type="button" data-pooja-id="POOJA_019" onclick="openSelectedPackageBooking(this)">
+        <span data-i18n="bookPackage">Book Complete Package</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<div class="product-note">Select your booking category (Single, Couple or Family). Enter your Gothram, names and Wish / Sankalpam in the booking form, then continue to payment.</div>
+</div> <!-- End shared Pooja Services frame -->
+
+    
+
+    
+<!-- =====================================================
+     POOJA POPUP
+===================================================== -->
+
+<div
+id="poojaPopup"
+style="
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:999;
+">
+
+<div
+style="
+background:white;
+padding:20px;
+border-radius:10px;
+width:90%;
+max-width:420px;
+max-height:90vh;
+overflow:auto;
+">
+
+<h3 id="popupTitle" data-i18n="bookPooja">
+Book Pooja
+</h3>
+<input
+id="gothram" data-i18n-placeholder="gothram"
+placeholder="Gothram"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+">
+
+
+<input
+id="name1" data-i18n-placeholder="name1"
+placeholder="Name 1"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+">
+
+
+<input
+id="name2" data-i18n-placeholder="name2"
+placeholder="Name 2 (Optional)"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+display:none;
+">
+
+
+<input
+id="name3" data-i18n-placeholder="name3"
+placeholder="Name 3 (Optional)"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+display:none;
+">
+
+
+<input
+id="name4" data-i18n-placeholder="name4"
+placeholder="Name 4 (Optional)"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+display:none;
+">
+
+
+<input
+id="name5" data-i18n-placeholder="name5"
+placeholder="Name 5 (Optional)"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+display:none;
+">
+
+
+<label
+for="wish"
+style="
+display:block;
+font-weight:600;
+font-size:13px;
+margin:8px 0 3px;
+text-align:left;
+">
+
+<span data-i18n="wishLabel">Wish / Sankalpam (సంకల్పం / మీ కోరిక)</span>
+
+</label>
+
+
+<textarea
+id="wish" data-i18n-placeholder="wish"
+placeholder="Your Wish / Sankalpam"
+style="
+width:100%;
+padding:8px;
+margin:0 0 4px;
+box-sizing:border-box;
+"></textarea>
+
+
+<div
+style="
+font-size:12px;
+color:#666;
+margin-bottom:6px;
+text-align:left;
+">
+
+<span data-i18n="sankalpamHint">Please enter your Wish / Sankalpam.</span>
+
+</div>
+
+
+<input
+id="phone" data-i18n-placeholder="phone"
+placeholder="Phone Number"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+">
+
+
+<input
+id="email" data-i18n-placeholder="email"
+placeholder="Email ID"
+style="
+width:100%;
+padding:8px;
+margin:6px 0;
+">
+
+
+<button
+class="btn"
+onclick="submitPoojaBooking()">
+
+<span data-i18n="proceedPayment">Proceed to Payment</span>
+
+</button>
+
+
+<button
+class="btn"
+style="
+background:#777;
+margin-top:10px;
+"
+onclick="closePoojaPopup()">
+
+<span data-i18n="cancel">Cancel</span>
+
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+let currentLanguage = "en";
+
+const languageText = {
+  en: {
+    navPoojas:"Poojas", navAstrology:"Astrology", navProducts:"Products",
+    poojaServices:"Pooja Services", decemberPoojasTitle:"Margashira Masa Special Poojas",
+    subrahmanyaTitle:"Subrahmanya Shashti Abhishekam & Pooja",
+    subrahmanyaDescription:"Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.",
+    vishnuTitle:"Vaikunta Ekadashi – Vishnu Saligrama Pooja",
+    vishnuDescription:"Vishnu Saligrama Shila Pooja will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    nandiTitle:"Nandi Abhishekam",
+    nandiDescription:"Nandi Abhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    arudraTitle:"Arudra Nakshatra Rudrabhishekam",
+    arudraDescription:"Rudrabhishekam will be performed with your Gotra Nama Sankalpam at Ayodhya.",
+    januaryCombinedTitle:"Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam",
+    januaryCombinedDescription:"Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.",
+    packageTitle:"Margashira Masa Complete Pooja Package",
+    packageDescription:"This complete package includes four special poojas: 20/12/2026 – Vaikunta Ekadashi – Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.",
+    originalPackageTotal:"Regular total:",
+    packageDiscount:"25% Package Discount",
+    packagePayable:"Package price after 25% discount:",
+    bookPackage:"Book Complete Package",
+    dateLabel:"Date:", selectCategory:"Select pooja category",
+    single:"Single", couple:"Couple", family:"Family", bookNow:"Book Now", bookingClosed:"Bookings Closed",
+    bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
+    name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
+    wish:"Your Wish / Sankalpam", wishLabel:"Wish / Sankalpam (సంకల్పం / మీ కోరిక)",
+    sankalpamHint:"Please enter your Wish / Sankalpam.", phone:"Phone Number", email:"Email ID",
+    proceedPayment:"Proceed to Payment", cancel:"Cancel"
+  },
+  te: {
+    navPoojas:"పూజలు", navAstrology:"జ్యోతిష్యం", navProducts:"ఉత్పత్తులు",
+    poojaServices:"పూజా సేవలు", decemberPoojasTitle:"మార్గశిర మాస ప్రత్యేక పూజలు",
+    subrahmanyaTitle:"సుబ్రహ్మణ్య షష్ఠి అభిషేకం మరియు పూజ",
+    subrahmanyaDescription:"ద్రాక్షారామం సమీపంలో మీ గోత్రనామ సంకల్పంతో సుబ్రహ్మణ్య స్వామి అభిషేకం మరియు పూజ నిర్వహించబడుతుంది.",
+    vishnuTitle:"వైకుంఠ ఏకాదశి – విష్ణు సాలగ్రామ పూజ",
+    vishnuDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో విష్ణు సాలగ్రామ శిలా పూజ నిర్వహించబడుతుంది.",
+    nandiTitle:"నంది అభిషేకం",
+    nandiDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో నంది అభిషేకం నిర్వహించబడుతుంది.",
+    arudraTitle:"ఆరుద్ర నక్షత్ర రుద్రాభిషేకం",
+    arudraDescription:"అయోధ్యలో మీ గోత్రనామ సంకల్పంతో రుద్రాభిషేకం నిర్వహించబడుతుంది.",
+    januaryCombinedTitle:"మాస శివరాత్రి / ప్రదోష వ్రతం – రుద్రాభిషేకం మరియు నంది అభిషేకం",
+    januaryCombinedDescription:"మాస శివరాత్రి / ప్రదోష వ్రతం సందర్భంగా రుద్రాభిషేకంతో పాటు నంది అభిషేకం కూడా కలిపి అయోధ్యలో మీ గోత్రనామ సంకల్పంతో నిర్వహించబడుతుంది.",
+    packageTitle:"మార్గశిర మాస సంపూర్ణ పూజా ప్యాకేజ్",
+    packageDescription:"ఈ ప్యాకేజ్‌లో నాలుగు ప్రత్యేక పూజలు ఉంటాయి: 20/12/2026 – వైకుంఠ ఏకాదశి విష్ణు సాలగ్రామ పూజ; 21/12/2026 – నంది అభిషేకం; 24/12/2026 – ఆరుద్ర నక్షత్ర రుద్రాభిషేకం; 05/01/2027 – మాస శివరాత్రి / ప్రదోష వ్రతం రుద్రాభిషేకం మరియు నంది అభిషేకం.",
+    originalPackageTotal:"అసలు మొత్తం:",
+    packageDiscount:"25% ప్యాకేజ్ డిస్కౌంట్",
+    packagePayable:"25% తగ్గింపు తర్వాత ప్యాకేజ్ ధర:",
+    bookPackage:"పూర్తి ప్యాకేజ్ బుక్ చేయండి",
+    dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
+    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి", bookingClosed:"బుకింగ్స్ ముగిశాయి",
+    bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
+    name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
+    wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"దయచేసి మీ కోరిక / సంకల్పాన్ని మీరే నమోదు చేయండి.",
+    phone:"ఫోన్ నంబర్", email:"ఈమెయిల్ ఐడీ", proceedPayment:"చెల్లింపుకు కొనసాగండి", cancel:"రద్దు చేయండి"
+  }
+};
+
+function setLanguage(language){
+  currentLanguage = language === "te" ? "te" : "en";
+  const words = languageText[currentLanguage];
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.getAttribute("data-i18n");
+    if(words[key]) element.textContent = words[key];
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
+    const key = element.getAttribute("data-i18n-placeholder");
+    if(words[key]) element.placeholder = words[key];
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach(element => {
+    const key = element.getAttribute("data-i18n-aria");
+    if(words[key]) element.setAttribute("aria-label", words[key]);
+  });
+  document.getElementById("langEnglish").classList.toggle("active", currentLanguage === "en");
+  document.getElementById("langTelugu").classList.toggle("active", currentLanguage === "te");
+  try { localStorage.setItem("pendyalaPoojaLanguage", currentLanguage); } catch(e) {}
+  if(typeof updateBookingButtons === "function") updateBookingButtons();
+  if(document.getElementById("poojaPopup").style.display === "flex" && selectedPoojaId === "POOJA_007"){
+    const title = currentLanguage === "te" ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం" : selectedPoojaName;
+    const type = currentLanguage === "te" ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[selectedPoojaType]) : selectedPoojaType;
+    document.getElementById("popupTitle").textContent = title + " - " + type;
+  }
+}
+
+document.addEventListener("DOMContentLoaded", function(){
+  let savedLanguage = "en";
+  try { savedLanguage = localStorage.getItem("pendyalaPoojaLanguage") || "en"; } catch(e) {}
+  setLanguage(savedLanguage);
+});
+
+function scrollSlider(btn, dir){
+
+    const wrapper =
+        btn.parentElement;
+
+    const slider =
+        wrapper.querySelector(".slider");
+
+    slider.scrollBy({
+
+        left:
+            dir * 300,
+
+        behavior:
+            "smooth"
+
+    });
+
+}
+
+
+let selectedPoojaType = "";
+
+let selectedPoojaName = "";
+
+let selectedPoojaId = "";
+
+let selectedPrice = "";
+
+
+/* =====================================================
+   OFFER EMAIL DATA
+===================================================== */
+
+let offerEmails = new Map();
+
+let offerEmailsLoaded = false;
+
+let offerEmailsLoadPromise = null;
+
+
+/* =====================================================
+   DISCOUNT SETTINGS
+===================================================== */
+
+const ENABLE_POOJA_DISCOUNTS = true;
+
+
+/*
+=====================================================
+DISCOUNT RULES
+
+Discounts apply to POOJA_003 and individual sevas POOJA_004, POOJA_006–POOJA_007 and POOJA_009–POOJA_011. Package IDs POOJA_008 (Complete Four Karthika Somavaram Package) and POOJA_012 (Complete Karthika Shiva Seva Package) are excluded from all returning-devotee discounts. POOJA_002 gets no discount.
+
+POOJA_002 = Kuja Dosha Nivarana/Shanthi Pooja (no discount)
+POOJA_003 = Chandi Homam (discount enabled)
+
+For Chandi Homam:
+
+Email appears 0 times
+→ First-time customer
+→ 0%
+
+Email appears 1 time
+→ Existing customer, 1 previous booking
+→ 5%
+
+Email appears 2 times
+→ 8%
+
+Email appears 3 times
+→ 10%
+
+Email appears 4 times
+→ 12%
+
+Email appears 5 or more times
+→ 12%
+
+IMPORTANT:
+The current booking is NOT added to the count.
+
+The count is taken ONLY from offer-emails.txt.
+=====================================================
+*/
+
+
+const BOOKING_STATUS = {
+    "POOJA_001": false,
+    "POOJA_002": true,
+    "POOJA_003": false,
+    "POOJA_004": true,
+    "POOJA_005": false,
+    "POOJA_006": false,
+    "POOJA_007": false,
+    "POOJA_008": true,
+    "POOJA_009": true,
+    "POOJA_010": true,
+    "POOJA_011": true,
+    "POOJA_012": false,
+    "POOJA_013": true,
+    "POOJA_014": true,
+    "POOJA_015": true,
+    "POOJA_016": true,
+    "POOJA_017": true,
+    "POOJA_018": true,
+    "POOJA_019": true
+};
+
+
+/* =====================================================
+   NORMALIZE EMAIL
+===================================================== */
+
+function normalizeEmail(email){
+
+    return String(email || "")
+        .trim()
+        .toLowerCase();
+
+}
+
+
+/* =====================================================
+   KARTHIKA PACKAGE EMAIL ELIGIBILITY
+===================================================== */
+
+let karthikaPackageEmails = new Set();
+let karthikaPackageEmailsLoaded = false;
+let karthikaPackageEmailsLoadPromise = null;
+
+function loadKarthikaPackageEmails(){
+
+    if(karthikaPackageEmailsLoadPromise){
+        return karthikaPackageEmailsLoadPromise;
+    }
+
+    karthikaPackageEmailsLoadPromise =
+        fetch("karthika-package-emails.txt", { cache:"no-store" })
+        .then(response => {
+            if(!response.ok){
+                throw new Error("karthika-package-emails.txt could not be loaded");
+            }
+            return response.text();
+        })
+        .then(text => {
+            karthikaPackageEmails = new Set(
+                text.split(/\r?\n/)
+                    .map(normalizeEmail)
+                    .filter(email => email && email.includes("@"))
+            );
+            karthikaPackageEmailsLoaded = true;
+        })
+        .catch(error => {
+            karthikaPackageEmails = new Set();
+            karthikaPackageEmailsLoaded = true;
+            console.error("Karthika package email list could not be loaded:", error);
+        });
+
+    return karthikaPackageEmailsLoadPromise;
+}
+
+function isKarthikaPackageCustomer(email){
+    const normalized = normalizeEmail(email);
+    const matched = karthikaPackageEmails.has(normalized);
+
+    // Browser console diagnostic: confirms the exact eligibility match.
+    console.log("[Karthika Hanuman eligibility]", {
+        email: normalized,
+        matched: matched,
+        loadedEmailCount: karthikaPackageEmails.size
+    });
+
+    return matched;
+}
+
+
+/* =====================================================
+   LOAD OFFER EMAILS
+===================================================== */
+
+function loadOfferEmails(){
+
+    if(offerEmailsLoadPromise){
+
+        return offerEmailsLoadPromise;
+
+    }
+
+
+    offerEmailsLoadPromise =
+        fetch(
+            "offer-emails.txt",
+            {
+                cache:"no-store"
+            }
+        )
+
+        .then(
+            response => {
+
+                if(!response.ok){
+
+                    throw new Error(
+                        "offer-emails.txt could not be loaded"
+                    );
+
+                }
+
+                return response.text();
+
+            }
+        )
+
+        .then(
+            text => {
+
+                /*
+                IMPORTANT:
+
+                DO NOT DEDUPLICATE EMAILS.
+
+                Every occurrence of an email
+                represents one previous booking.
+
+                Example:
+
+                ravi@gmail.com
+                ravi@gmail.com
+                ravi@gmail.com
+
+                = 3 previous bookings
+                */
+
+
+                offerEmails.clear();
+
+
+                text
+                    .split(/\r?\n/)
+                    .map(
+                        normalizeEmail
+                    )
+                    .filter(
+                        email =>
+                            email &&
+                            email.includes("@")
+                    )
+                    .forEach(
+                        email => {
+
+                            const count =
+                                offerEmails.get(email) || 0;
+
+                            offerEmails.set(
+                                email,
+                                count + 1
+                            );
+
+                        }
+                    );
+
+
+                offerEmailsLoaded = true;
+
+
+                console.log(
+                    "Offer email history loaded.",
+                    "Unique emails:",
+                    offerEmails.size
+                );
+
+            }
+        )
+
+        .catch(
+            error => {
+
+                /*
+                If the file cannot be loaded,
+                do NOT give a discount.
+
+                This prevents a new customer
+                from accidentally getting 5%.
+                */
+
+                offerEmails =
+                    new Map();
+
+                offerEmailsLoaded = true;
+
+
+                console.error(
+                    "Offer email file not loaded:",
+                    error
+                );
+
+            }
+        );
+
+
+    return offerEmailsLoadPromise;
+
+}
+
+
+/* =====================================================
+   GET OFFER DISCOUNT
+===================================================== */
+
+function getOfferDiscount(
+    poojaId,
+    email
+){
+
+    /*
+    Discounts apply to Chandi Homam (POOJA_003), and individual Karthika sevas (POOJA_004–POOJA_007 and POOJA_009–POOJA_011). Both package IDs POOJA_008 and POOJA_012 are excluded from discounts. Kuja Dosha Nivarana/Shanthi Pooja (POOJA_002) gets no discount.
+    */
+
+    if(
+        !ENABLE_POOJA_DISCOUNTS ||
+        ![
+             "POOJA_003","POOJA_004","POOJA_005",
+             "POOJA_006","POOJA_007",
+             "POOJA_009","POOJA_010","POOJA_011","POOJA_014","POOJA_015","POOJA_016","POOJA_017","POOJA_018"].includes(poojaId)
+    ){
+
+        return 0;
+
+    }
+
+
+    const cleanEmail =
+        normalizeEmail(email);
+
+
+    if(
+        !cleanEmail ||
+        !cleanEmail.includes("@")
+    ){
+
+        return 0;
+
+    }
+
+
+    /*
+    IMPORTANT:
+
+    This is the number of PREVIOUS bookings
+    already present in offer-emails.txt.
+
+    DO NOT increment this count here.
+
+    First-time customer:
+    count = 0 → 0%
+
+    Existing customer with 1 previous:
+    count = 1 → 5%
+    */
+
+    const bookingCount =
+        offerEmails.get(cleanEmail) || 0;
+
+
+    if(bookingCount >= 5){
+
+        return 12;
+
+    }
+
+
+    if(bookingCount === 4){
+
+        return 12;
+
+    }
+
+
+    if(bookingCount === 3){
+
+        return 10;
+
+    }
+
+
+    if(bookingCount === 2){
+
+        return 8;
+
+    }
+
+
+    if(bookingCount === 1){
+
+        return 5;
+
+    }
+
+
+    /*
+    count = 0
+    means the email is NOT in offer-emails.txt.
+
+    Therefore:
+    FIRST-TIME CUSTOMER = NO DISCOUNT.
+    */
+
+    return 0;
+
+}
+
+
+/* =====================================================
+   BOOKING STATUS
+===================================================== */
+
+function isBookingOpen(poojaId){
+
+    return (
+        BOOKING_STATUS[poojaId] === true
+    );
+
+}
+
+
+/* =====================================================
+   CLOSED MESSAGE
+===================================================== */
+
+function showBookingClosedMessage(
+    poojaName
+){
+
+    alert(
+        poojaName +
+        " booking is currently closed."
+    );
+
+}
+
+
+/* =====================================================
+   EVENT CARD PRICING
+===================================================== */
+
+function getSelectedEventType(card){
+    const selected = card.querySelector('input[type="radio"]:checked');
+    return selected ? selected.value : "Single";
+}
+
+function getEventPrice(type){
+    const prices = {"Single":"801","Couple":"1116","Family":"1401"};
+    return prices[type] || "801";
+}
+
+function updateEventCardPrice(card){
+    const type = getSelectedEventType(card);
+    const priceElement = card.querySelector(".event-price");
+    if(priceElement) priceElement.textContent = "₹" + getEventPrice(type);
+}
+
+function openSelectedEventBooking(btn, poojaId, poojaName){
+    const card = btn.closest(".event-card");
+    const type = getSelectedEventType(card);
+    updateEventCardPrice(card);
+    openPoojaPopup(btn, type, poojaName, poojaId);
+}
+
+
+/* =====================================================
+   MARGASHIRA COMPLETE PACKAGE PRICING
+===================================================== */
+
+function getPackageOriginalTotal(type){
+    const totals = {
+        "Single": 3204,
+        "Couple": 4464,
+        "Family": 5604
+    };
+    return totals[type] || totals["Single"];
+}
+
+function getPackageDiscountedTotal(type){
+    return Math.round(getPackageOriginalTotal(type) * 0.75);
+}
+
+function updatePackagePrice(card){
+    const type = getSelectedEventType(card);
+    const original = getPackageOriginalTotal(type);
+    const discounted = getPackageDiscountedTotal(type);
+    const originalElement = card.querySelector("#packageOriginalPrice");
+    const finalElement = card.querySelector("#packageFinalPrice");
+    if(originalElement) originalElement.textContent = "₹" + original.toLocaleString("en-IN");
+    if(finalElement) finalElement.textContent = "₹" + discounted.toLocaleString("en-IN");
+}
+
+function openSelectedPackageBooking(btn){
+    const card = btn.closest(".event-card");
+    const type = getSelectedEventType(card);
+    const packageName = currentLanguage === "te"
+        ? "మార్గశిర మాస సంపూర్ణ పూజా ప్యాకేజ్"
+        : "Margashira Masa Complete Pooja Package";
+
+    updatePackagePrice(card);
+    openPoojaPopup(btn, type, packageName, "POOJA_019");
+
+    // The payment calculation starts from the combined regular price;
+    // submitPoojaBooking applies the package's fixed 25% discount.
+    selectedPrice = String(getPackageOriginalTotal(type));
+}
+
+
+/* =====================================================
+   OPEN POOJA POPUP
+===================================================== */
+
+function openPoojaPopup(
+    btn,
+    type,
+    poojaName,
+    poojaId
+){
+
+    if(!isBookingOpen(poojaId)){
+
+        showBookingClosedMessage(
+            poojaName
+        );
+
+        return;
+
+    }
+
+
+    selectedPoojaId =
+        poojaId;
+
+    selectedPoojaName =
+        poojaName;
+
+    selectedPoojaType =
+        type;
+
+
+    const priceElement =
+        btn
+        .closest(".service-card")
+        .querySelector(".price");
+
+
+    selectedPrice =
+        priceElement
+
+        ? priceElement
+            .innerText
+            .replace(/[₹,\s]/g,"")
+            .trim()
+
+        : "";
+
+
+    const popupPoojaName = (poojaId === "POOJA_007" && currentLanguage === "te")
+        ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం"
+        : poojaName;
+    const popupType = currentLanguage === "te"
+        ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[type] || type)
+        : type;
+    document.getElementById("popupTitle").innerText = popupPoojaName + " - " + popupType;
+
+
+    /* Keep Wish / Sankalpam empty for every booking. The customer enters it. */
+    document.getElementById("wish").value = "";
+
+    document
+        .getElementById("name2")
+        .style.display =
+        "none";
+
+
+    document
+        .getElementById("name3")
+        .style.display =
+        "none";
+
+
+    document
+        .getElementById("name4")
+        .style.display =
+        "none";
+
+
+    document
+        .getElementById("name5")
+        .style.display =
+        "none";
+
+
+    if(type === "Couple"){
+
+        document
+            .getElementById("name2")
+            .style.display =
+            "block";
+
+    }
+
+
+    if(type === "Family"){
+
+        document
+            .getElementById("name2")
+            .style.display =
+            "block";
+
+        document
+            .getElementById("name3")
+            .style.display =
+            "block";
+
+        document
+            .getElementById("name4")
+            .style.display =
+            "block";
+
+        document
+            .getElementById("name5")
+            .style.display =
+            "block";
+
+    }
+
+
+    document
+        .getElementById("poojaPopup")
+        .style.display =
+        "flex";
+
+}
+
+
+/* =====================================================
+   CLOSE POPUP
+===================================================== */
+
+function closePoojaPopup(){
+
+    document
+        .getElementById("poojaPopup")
+        .style.display =
+        "none";
+
+}
+
+
+/* =====================================================
+   SUBMIT POOJA BOOKING
+===================================================== */
+
+function submitPoojaBooking(){
+
+    /*
+    IMPORTANT:
+
+    Wait until offer-emails.txt is loaded.
+
+    Otherwise a returning customer could
+    incorrectly receive 0% because the file
+    has not loaded yet.
+    */
+
+    if(!offerEmailsLoaded || !karthikaPackageEmailsLoaded){
+
+        Promise.all([
+            loadOfferEmails(),
+            loadKarthikaPackageEmails()
+        ]).then(function(){
+            submitPoojaBooking();
+        });
+
+        return;
+
+    }
+
+
+    if(!isBookingOpen(selectedPoojaId)){
+
+        showBookingClosedMessage(
+            selectedPoojaName
+        );
+
+        closePoojaPopup();
+
+        return;
+
+    }
+
+
+    let data = {
+
+        type:"pooja",
+
+        poojaType:
+            selectedPoojaType,
+
+        poojaId:
+            selectedPoojaId,
+
+        product:
+            selectedPoojaName,
+
+        gothram:
+            document
+            .getElementById("gothram")
+            .value
+            .trim(),
+
+        name1:
+            document
+            .getElementById("name1")
+            .value
+            .trim(),
+
+        name2:
+            document
+            .getElementById("name2")
+            .value
+            .trim(),
+
+        name3:
+            document
+            .getElementById("name3")
+            .value
+            .trim(),
+
+        name4:
+            document
+            .getElementById("name4")
+            .value
+            .trim(),
+
+        name5:
+            document
+            .getElementById("name5")
+            .value
+            .trim(),
+
+        wish:
+            document
+            .getElementById("wish")
+            .value
+            .trim(),
+
+        phone:
+            document
+            .getElementById("phone")
+            .value
+            .trim(),
+
+        email:
+            document
+            .getElementById("email")
+            .value
+            .trim()
+
+    };
+
+
+    // Allow English and Telugu letters, vowel signs/diacritics,
+    // spaces, periods, apostrophes, and hyphens in names and gothras.
+    const nameRegex =
+        /^[A-Za-z\u0C00-\u0C7F\s.'’\-]+$/u;
+
+    const phoneRegex =
+        /^[0-9+\-\s()]{7,20}$/;
+
+    const emailRegex =
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+    if(
+        !data.gothram ||
+        !data.name1 ||
+        !data.phone ||
+        !data.email
+    ){
+
+        alert(
+            "Please fill all required details"
+        );
+
+        return;
+
+    }
+
+
+    if(!nameRegex.test(data.name1)){
+
+        alert(
+            "Name should contain English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(
+        data.name2 &&
+        !nameRegex.test(data.name2)
+    ){
+
+        alert(
+            "Name 2: Please use English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(
+        data.name3 &&
+        !nameRegex.test(data.name3)
+    ){
+
+        alert(
+            "Name 3: Please use English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(
+        data.name4 &&
+        !nameRegex.test(data.name4)
+    ){
+
+        alert(
+            "Name 4: Please use English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(
+        data.name5 &&
+        !nameRegex.test(data.name5)
+    ){
+
+        alert(
+            "Name 5: Please use English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(!nameRegex.test(data.gothram)){
+
+        alert(
+            "Gothram: Please use English or Telugu letters only"
+        );
+
+        return;
+
+    }
+
+
+    if(!phoneRegex.test(data.phone)){
+
+        alert(
+            "Please enter valid phone number"
+        );
+
+        return;
+
+    }
+
+
+    if(!emailRegex.test(data.email)){
+
+        alert(
+            "Please enter valid email"
+        );
+
+        return;
+
+    }
+
+
+    localStorage.setItem(
+        "temp_type",
+        "pooja"
+    );
+
+
+    localStorage.setItem(
+        "temp_pooja",
+        selectedPoojaName
+    );
+
+
+    localStorage.setItem(
+        "temp_gothram",
+        data.gothram
+    );
+
+
+    localStorage.setItem(
+        "temp_name1",
+        data.name1
+    );
+
+
+    localStorage.setItem(
+        "temp_name2",
+        data.name2
+    );
+
+
+    localStorage.setItem(
+        "temp_name3",
+        data.name3
+    );
+
+
+    localStorage.setItem(
+        "temp_name4",
+        data.name4
+    );
+
+
+    localStorage.setItem(
+        "temp_name5",
+        data.name5
+    );
+
+
+    localStorage.setItem(
+        "temp_wish",
+        data.wish
+    );
+
+
+    localStorage.setItem(
+        "temp_phone",
+        data.phone
+    );
+
+
+    localStorage.setItem(
+        "temp_email",
+        data.email
+    );
+
+
+    let originalPrice =
+        parseFloat(selectedPrice);
+
+
+    let finalPrice =
+        originalPrice;
+
+
+    /*
+    Calculate discount based ONLY on
+    previous email occurrences.
+    */
+
+    const discountPercent =
+        selectedPoojaId === "POOJA_019"
+            ? 25
+            : getOfferDiscount(
+                selectedPoojaId,
+                data.email
+            );
+
+
+    if(discountPercent > 0){
+
+        finalPrice =
+            Math.round(
+                originalPrice *
+                (1 - discountPercent / 100)
+            );
+
+    }
+
+
+    localStorage.setItem(
+        "discount_percent",
+        String(discountPercent)
+    );
+
+
+    localStorage.setItem(
+        "original_price",
+        String(originalPrice)
+    );
+
+
+    localStorage.setItem(
+        "temp_price",
+        String(finalPrice)
+    );
+
+
+    localStorage.setItem(
+        "selected_pooja_id",
+        selectedPoojaId
+    );
+
+    const isOpenAmountEligible =
+        selectedPoojaId === "POOJA_013" &&
+        isKarthikaPackageCustomer(data.email);
+
+    localStorage.setItem(
+        "karthika_package_open_amount",
+        isOpenAmountEligible ? "true" : "false"
+    );
+
+    window.location.href =
+        "payment.html";
+
+}
+
+
+/* =====================================================
+   UPDATE BOOKING BUTTONS
+===================================================== */
+
+function updateBookingButtons(){
+
+    document
+        .querySelectorAll(".service-card button.btn, .event-card button.btn")
+        .forEach(btn => {
+
+            const onclickText = btn.getAttribute("onclick") || "";
+            const match = onclickText.match(
+                /openPoojaPopup\(this,'[^']*','([^']*)','([^']*)'\)/
+            );
+            const poojaId = btn.getAttribute("data-pooja-id") || (match ? match[2] : "");
+            if(!poojaId) return;
+
+            const closedLabel = btn.querySelector('[data-i18n="bookingClosed"]');
+
+            if(isBookingOpen(poojaId)){
+                btn.disabled = false;
+                btn.style.pointerEvents = "auto";
+                btn.style.opacity = "1";
+                btn.style.background = "#ff6600";
+                btn.style.cursor = "pointer";
+                btn.removeAttribute("aria-disabled");
+            } else {
+                if(closedLabel){
+                    closedLabel.textContent = currentLanguage === "te" ? "బుకింగ్స్ ముగిశాయి" : "Bookings Closed";
+                } else {
+                    btn.textContent = currentLanguage === "te" ? "బుకింగ్స్ ముగిశాయి" : "Bookings Closed";
+                }
+                btn.disabled = true;
+                btn.style.pointerEvents = "none";
+                btn.style.opacity = "0.65";
+                btn.style.background = "#999";
+                btn.style.cursor = "not-allowed";
+                btn.setAttribute("aria-disabled", "true");
+            }
+        });
+}
+
+
+/* =====================================================
+   PAGE LOAD
+===================================================== */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function(){
+
+        updateBookingButtons();
+
+        document.querySelectorAll('.event-card input[type="radio"]').forEach(function(radio){
+            radio.addEventListener("change", function(){
+                updateEventCardPrice(radio.closest(".event-card"));
+            });
+        });
+        document.querySelectorAll(".event-card").forEach(function(card){
+            if(card.classList.contains("package-card")){
+                updatePackagePrice(card);
+            } else {
+                updateEventCardPrice(card);
+            }
+        });
+        document.querySelectorAll('input[name="packageType019"]').forEach(function(radio){
+            radio.addEventListener("change", function(){
+                updatePackagePrice(radio.closest(".package-card"));
+            });
+        });
+
+        loadOfferEmails();
+        loadKarthikaPackageEmails();
+
+    }
+);
+
+</script>
+<!-- Divine Blessings Footer -->
+
+
+<footer class="divine-footer">
+  <div class="divine-symbols">🕉️ ❋ 🔱 ❋ 🕉️</div>
+
+  <p class="divine-blessing">
+    🙏 పరమేశ్వరుని అనుగ్రహంతో అందరికీ
+    <strong>మంచి జరగాలని</strong> మనస్ఫూర్తిగా కోరుకుంటూ 🙏
+  </p>
+
+  <div class="divine-divider">✦ ━━━━━━━━━━ ✦</div>
+
+  <p class="divine-signature">
+    మీ <strong>Ravi Kumar Pendyala</strong>
+  </p>
+
+  <p class="divine-company">
+    🕉️ <strong>PENDYALA DIVINE SERVICES</strong> 🔱
+  </p>
+
+  <a class="divine-website" href="https://pendyaladivine.com">
+    www.pendyaladivine.com
+  </a>
+
+  <div class="divine-symbols bottom-symbols">
+    ॥ ఓం నమః శివాయ ॥
+  </div>
+</footer>
+
+<style>
+.divine-footer {
+  background: linear-gradient(135deg, #4b0909, #8b1a0e, #4b0909);
+  color: #fff3d0;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 30px;
+  border-top: 4px solid #d4af37;
+  font-family: Georgia, "Noto Sans Telugu", serif;
+}
+
+.divine-symbols {
+  color: #ffd76a;
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.divine-blessing {
+  font-size: 19px;
+  line-height: 1.9;
+  margin: 10px auto;
+  max-width: 750px;
+}
+
+.divine-blessing strong {
+  color: #ffd76a;
+  font-weight: 800;
+}
+
+.divine-divider {
+  color: #e7bd54;
+  margin: 15px 0;
+  letter-spacing: 2px;
+}
+
+.divine-signature {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.divine-signature strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.divine-company {
+  font-size: 19px;
+  color: #ffd76a;
+  margin: 12px 0;
+  letter-spacing: 1px;
+}
+
+.divine-website {
+  display: inline-block;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px solid #ffd76a;
+  padding-bottom: 4px;
+}
+
+.divine-website:hover {
+  color: #ffd76a;
+}
+
+.bottom-symbols {
+  margin: 20px 0 0;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .divine-footer {
+    padding: 24px 12px;
+  }
+
+  .divine-blessing {
+    font-size: 16px;
+  }
+
+  .divine-company {
+    font-size: 16px;
+  }
+}
+</style>
+    
+</body>
+
+</html>
