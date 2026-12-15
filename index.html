@@ -627,7 +627,7 @@ Pooja Services
       </div>
       <div class="karthika-actions">
         <span class="price karthika-price event-price" aria-live="polite">₹801</span>
-        <button class="btn" type="button" data-pooja-id="POOJA_007" onclick="openSelectedEventBooking(this,'POOJA_007','Subrahmanya Shashti Abhishekam & Pooja')"><span data-i18n="bookNow">Book Now</span></button>
+        <button class="btn" type="button" data-pooja-id="POOJA_007" disabled aria-disabled="true" style="background:#999;opacity:0.65;cursor:not-allowed;pointer-events:none;"><span data-i18n="bookingClosed">Booking Closed</span></button>
       </div>
     </div>
   </div>
@@ -719,7 +719,7 @@ Pooja Services
     </p>
     <p class="desc package-original-line">
       <span data-i18n="originalPackageTotal">Regular total:</span>
-      <s id="packageOriginalPrice">₹4,005</s>
+      <s id="packageOriginalPrice">₹3,204</s>
       <strong class="package-discount" data-i18n="packageDiscount">25% Package Discount</strong>
     </p>
     <div class="karthika-options" role="radiogroup" aria-label="Select package category">
@@ -729,7 +729,7 @@ Pooja Services
     </div>
     <div class="karthika-actions">
       <span class="desc" data-i18n="packagePayable">Package price after 25% discount:</span>
-      <span id="packageFinalPrice" class="price karthika-price" aria-live="polite">₹3,004</span>
+      <span id="packageFinalPrice" class="price karthika-price" aria-live="polite">₹2,403</span>
       <button class="btn" type="button" data-pooja-id="POOJA_019" onclick="openSelectedPackageBooking(this)">
         <span data-i18n="bookPackage">Book Complete Package</span>
       </button>
@@ -943,13 +943,13 @@ const languageText = {
     januaryCombinedTitle:"Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam",
     januaryCombinedDescription:"Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.",
     packageTitle:"Margashira Masa Complete Pooja Package",
-    packageDescription:"This complete package includes all five special poojas: 15/12/2026 – Subrahmanya Shashti Abhishekam & Pooja; 20/12/2026 – Vaikunta Ekadashi – Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.",
+    packageDescription:"This complete package includes four special poojas: 20/12/2026 – Vaikunta Ekadashi – Vishnu Saligrama Pooja; 21/12/2026 – Nandi Abhishekam; 24/12/2026 – Arudra Nakshatra Rudrabhishekam; 05/01/2027 – Masa Shivaratri / Pradosha Vratham – Rudrabhishekam & Nandi Abhishekam.",
     originalPackageTotal:"Regular total:",
     packageDiscount:"25% Package Discount",
     packagePayable:"Package price after 25% discount:",
     bookPackage:"Book Complete Package",
     dateLabel:"Date:", selectCategory:"Select pooja category",
-    single:"Single", couple:"Couple", family:"Family", bookNow:"Book Now",
+    single:"Single", couple:"Couple", family:"Family", bookNow:"Book Now", bookingClosed:"Bookings Closed",
     bookPooja:"Book Pooja", gothram:"Gothram", name1:"Name 1", name2:"Name 2 (Optional)",
     name3:"Name 3 (Optional)", name4:"Name 4 (Optional)", name5:"Name 5 (Optional)",
     wish:"Your Wish / Sankalpam", wishLabel:"Wish / Sankalpam (సంకల్పం / మీ కోరిక)",
@@ -970,13 +970,13 @@ const languageText = {
     januaryCombinedTitle:"మాస శివరాత్రి / ప్రదోష వ్రతం – రుద్రాభిషేకం మరియు నంది అభిషేకం",
     januaryCombinedDescription:"మాస శివరాత్రి / ప్రదోష వ్రతం సందర్భంగా రుద్రాభిషేకంతో పాటు నంది అభిషేకం కూడా కలిపి అయోధ్యలో మీ గోత్రనామ సంకల్పంతో నిర్వహించబడుతుంది.",
     packageTitle:"మార్గశిర మాస సంపూర్ణ పూజా ప్యాకేజ్",
-    packageDescription:"ఈ ప్యాకేజ్‌లో ఐదు ప్రత్యేక పూజలు ఉంటాయి: 15/12/2026 – సుబ్రహ్మణ్య షష్ఠి అభిషేకం మరియు పూజ; 20/12/2026 – వైకుంఠ ఏకాదశి విష్ణు సాలగ్రామ పూజ; 21/12/2026 – నంది అభిషేకం; 24/12/2026 – ఆరుద్ర నక్షత్ర రుద్రాభిషేకం; 05/01/2027 – మాస శివరాత్రి / ప్రదోష వ్రతం రుద్రాభిషేకం మరియు నంది అభిషేకం.",
+    packageDescription:"ఈ ప్యాకేజ్‌లో నాలుగు ప్రత్యేక పూజలు ఉంటాయి: 20/12/2026 – వైకుంఠ ఏకాదశి విష్ణు సాలగ్రామ పూజ; 21/12/2026 – నంది అభిషేకం; 24/12/2026 – ఆరుద్ర నక్షత్ర రుద్రాభిషేకం; 05/01/2027 – మాస శివరాత్రి / ప్రదోష వ్రతం రుద్రాభిషేకం మరియు నంది అభిషేకం.",
     originalPackageTotal:"అసలు మొత్తం:",
     packageDiscount:"25% ప్యాకేజ్ డిస్కౌంట్",
     packagePayable:"25% తగ్గింపు తర్వాత ప్యాకేజ్ ధర:",
     bookPackage:"పూర్తి ప్యాకేజ్ బుక్ చేయండి",
     dateLabel:"తేదీ:", selectCategory:"పూజా విధానాన్ని ఎంచుకోండి",
-    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి",
+    single:"ఒకరు", couple:"దంపతులు", family:"కుటుంబం", bookNow:"బుక్ చేయండి", bookingClosed:"బుకింగ్స్ ముగిశాయి",
     bookPooja:"పూజ బుక్ చేయండి", gothram:"గోత్రం", name1:"పేరు 1", name2:"పేరు 2 (ఐచ్ఛికం)",
     name3:"పేరు 3 (ఐచ్ఛికం)", name4:"పేరు 4 (ఐచ్ఛికం)", name5:"పేరు 5 (ఐచ్ఛికం)",
     wish:"మీ కోరిక / సంకల్పం", wishLabel:"కోరిక / సంకల్పం", sankalpamHint:"దయచేసి మీ కోరిక / సంకల్పాన్ని మీరే నమోదు చేయండి.",
@@ -1002,6 +1002,7 @@ function setLanguage(language){
   document.getElementById("langEnglish").classList.toggle("active", currentLanguage === "en");
   document.getElementById("langTelugu").classList.toggle("active", currentLanguage === "te");
   try { localStorage.setItem("pendyalaPoojaLanguage", currentLanguage); } catch(e) {}
+  if(typeof updateBookingButtons === "function") updateBookingButtons();
   if(document.getElementById("poojaPopup").style.display === "flex" && selectedPoojaId === "POOJA_007"){
     const title = currentLanguage === "te" ? "కార్తీక మాస శివరాత్రి – రుద్రాభిషేకం" : selectedPoojaName;
     const type = currentLanguage === "te" ? ({Single:"ఒకరు", Couple:"దంపతులు", Family:"కుటుంబం"}[selectedPoojaType]) : selectedPoojaType;
@@ -1109,7 +1110,7 @@ const BOOKING_STATUS = {
     "POOJA_004": true,
     "POOJA_005": false,
     "POOJA_006": false,
-    "POOJA_007": true,
+    "POOJA_007": false,
     "POOJA_008": true,
     "POOJA_009": true,
     "POOJA_010": true,
@@ -1491,9 +1492,9 @@ function openSelectedEventBooking(btn, poojaId, poojaName){
 
 function getPackageOriginalTotal(type){
     const totals = {
-        "Single": 4005,
-        "Couple": 5580,
-        "Family": 7005
+        "Single": 3204,
+        "Couple": 4464,
+        "Family": 5604
     };
     return totals[type] || totals["Single"];
 }
@@ -2065,10 +2066,9 @@ function updateBookingButtons(){
             const poojaId = btn.getAttribute("data-pooja-id") || (match ? match[2] : "");
             if(!poojaId) return;
 
-            const label = btn.querySelector('[data-i18n="bookNow"]') || btn;
+            const closedLabel = btn.querySelector('[data-i18n="bookingClosed"]');
 
             if(isBookingOpen(poojaId)){
-                if(poojaId !== "POOJA_019") label.textContent = "Book Now";
                 btn.disabled = false;
                 btn.style.pointerEvents = "auto";
                 btn.style.opacity = "1";
@@ -2076,7 +2076,11 @@ function updateBookingButtons(){
                 btn.style.cursor = "pointer";
                 btn.removeAttribute("aria-disabled");
             } else {
-                label.textContent = "Booking Closed";
+                if(closedLabel){
+                    closedLabel.textContent = currentLanguage === "te" ? "బుకింగ్స్ ముగిశాయి" : "Bookings Closed";
+                } else {
+                    btn.textContent = currentLanguage === "te" ? "బుకింగ్స్ ముగిశాయి" : "Bookings Closed";
+                }
                 btn.disabled = true;
                 btn.style.pointerEvents = "none";
                 btn.style.opacity = "0.65";
