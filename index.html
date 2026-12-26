@@ -862,7 +862,7 @@ let currentLanguage = "en";
 const languageText = {
   en: {
     navPoojas:"Poojas", navAstrology:"Astrology", navProducts:"Products",
-    poojaServices:"Pooja Services", decemberPoojasTitle:"Margashira Masa Special Poojas",
+    poojaServices:"Pooja Services", footerBlessing:"With the blessings of Lord Parameswara, I sincerely wish everyone well.", footerSignature:"Ravi Kumar Pendyala", decemberPoojasTitle:"Margashira Masa Special Poojas",
     subrahmanyaTitle:"Subrahmanya Shashti Abhishekam & Pooja",
     subrahmanyaDescription:"Subrahmanya Swamy Abhishekam and Pooja will be performed with your Gotra Nama Sankalpam near Draksharamam.",
     vishnuTitle:"Vaikunta Ekadashi – Vishnu Saligrama Pooja",
@@ -887,7 +887,7 @@ const languageText = {
   },
   te: {
     navPoojas:"పూజలు", navAstrology:"జ్యోతిష్యం", navProducts:"ఉత్పత్తులు",
-    poojaServices:"పూజా సేవలు", decemberPoojasTitle:"మార్గశిర మాస ప్రత్యేక పూజలు",
+    poojaServices:"పూజా సేవలు", footerBlessing:"పరమేశ్వర అనుగ్రహంతో అందరికీ మంచి జరగాలని మనస్ఫూర్తిగా కోరుకుంటూ", footerSignature:"మీ రవికుమార్ పెండ్యాల", decemberPoojasTitle:"మార్గశిర మాస ప్రత్యేక పూజలు",
     subrahmanyaTitle:"సుబ్రహ్మణ్య షష్ఠి అభిషేకం మరియు పూజ",
     subrahmanyaDescription:"ద్రాక్షారామం సమీపంలో మీ గోత్రనామ సంకల్పంతో సుబ్రహ్మణ్య స్వామి అభిషేకం మరియు పూజ నిర్వహించబడుతుంది.",
     vishnuTitle:"వైకుంఠ ఏకాదశి – విష్ణు సాలగ్రామ పూజ",
@@ -2056,118 +2056,70 @@ document.addEventListener(
 );
 
 </script>
-<!-- Divine Blessings Footer -->
-
-
+<!-- Compact Pendyala Divine Footer -->
 <footer class="divine-footer">
-  <div class="divine-symbols">🕉️ ❋ 🔱 ❋ 🕉️</div>
-
-  <p class="divine-blessing">
-    🙏 పరమేశ్వరుని అనుగ్రహంతో అందరికీ
-    <strong>మంచి జరగాలని</strong> మనస్ఫూర్తిగా కోరుకుంటూ 🙏
+  <p class="divine-blessing" data-i18n="footerBlessing">
+    With the blessings of Lord Parameswara, I sincerely wish everyone well.
   </p>
-
-  <div class="divine-divider">✦ ━━━━━━━━━━ ✦</div>
-
-  <p class="divine-signature">
-    మీ <strong>Ravi Kumar Pendyala</strong>
-  </p>
-
-  <p class="divine-company">
-    🕉️ <strong>PENDYALA DIVINE SERVICES</strong> 🔱
-  </p>
-
+  <p class="divine-signature" data-i18n="footerSignature">Ravi Kumar Pendyala</p>
+  <p class="divine-company">PENDYALA DIVINE SERVICES</p>
   <a class="divine-website" href="https://pendyaladivine.com">
     www.pendyaladivine.com
   </a>
-
-  <div class="divine-symbols bottom-symbols">
-    ॥ ఓం నమః శివాయ ॥
-  </div>
 </footer>
 
 <style>
 .divine-footer {
-  background: linear-gradient(135deg, #4b0909, #8b1a0e, #4b0909);
-  color: #fff3d0;
+  background: #fff7ef;
+  color: #75452f;
   text-align: center;
-  padding: 30px 15px;
-  margin-top: 30px;
-  border-top: 4px solid #d4af37;
-  font-family: Georgia, "Noto Sans Telugu", serif;
-}
-
-.divine-symbols {
-  color: #ffd76a;
-  font-size: 23px;
-  font-weight: bold;
-  margin-bottom: 15px;
+  padding: 14px 12px;
+  margin-top: 14px;
+  border-top: 2px solid #ff8a3d;
+  font-family: Arial, "Noto Sans Telugu", sans-serif;
 }
 
 .divine-blessing {
-  font-size: 19px;
-  line-height: 1.9;
-  margin: 10px auto;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0 auto 5px;
   max-width: 750px;
 }
 
-.divine-blessing strong {
-  color: #ffd76a;
-  font-weight: 800;
-}
-
-.divine-divider {
-  color: #e7bd54;
-  margin: 15px 0;
-  letter-spacing: 2px;
-}
-
 .divine-signature {
-  font-size: 18px;
-  margin: 10px 0;
-}
-
-.divine-signature strong {
-  color: #ffffff;
-  font-weight: 800;
+  font-size: 13px;
+  margin: 3px 0;
+  color: #75452f;
 }
 
 .divine-company {
-  font-size: 19px;
-  color: #ffd76a;
-  margin: 12px 0;
-  letter-spacing: 1px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #e96820;
+  margin: 3px 0 5px;
+  letter-spacing: 0.3px;
 }
 
 .divine-website {
   display: inline-block;
-  color: #ffffff;
+  color: #e96820;
+  font-size: 12px;
   font-weight: bold;
   text-decoration: none;
-  border-bottom: 1px solid #ffd76a;
-  padding-bottom: 4px;
 }
 
 .divine-website:hover {
-  color: #ffd76a;
-}
-
-.bottom-symbols {
-  margin: 20px 0 0;
-  font-size: 18px;
+  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
   .divine-footer {
-    padding: 24px 12px;
+    padding: 12px 9px;
+    margin-top: 12px;
   }
 
   .divine-blessing {
-    font-size: 16px;
-  }
-
-  .divine-company {
-    font-size: 16px;
+    font-size: 13px;
   }
 }
 </style>
