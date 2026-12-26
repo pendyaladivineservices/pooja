@@ -375,6 +375,40 @@ header{
     .package-card .package-mark{font-size:38px}
 }
 
+/* Subtle white-and-orange separation between the Pooja Services frame and its pooja item cards. */
+#poojas.section-card{
+    background:#fffaf4;
+    border:1px solid #f2dfcc;
+    box-shadow:0 2px 10px rgba(139,69,19,0.07);
+}
+#poojas > .event-card{
+    background:#ffffff;
+    border:1px solid #f1d7c0;
+    box-shadow:0 2px 9px rgba(139,69,19,0.09);
+}
+
+/* Balanced mobile spacing between navigation, section heading and first pooja card. */
+@media (max-width:600px){
+    .menu{
+        padding:6px 10px;
+        gap:7px;
+    }
+    .container{
+        padding:7px 10px 10px;
+    }
+    .section-card{
+        margin:7px auto;
+        padding:10px;
+    }
+    .section-title{
+        margin:0 0 7px;
+    }
+    .event-card{
+        margin:7px auto;
+        padding:12px;
+    }
+}
+
 </style>
 
 </head>
@@ -611,13 +645,10 @@ Pooja Services
      DECEMBER SPECIAL POOJA SERVICES
 ===================================================== -->
 
-<div class="slider-wrapper karthika-week">
-  <!-- <h2 class="section-title" data-i18n="decemberPoojasTitle">Margashira Masa Special Poojas</h2> -->
-
-</div>  <div class="service-card karthika-card event-card">
+<div class="service-card karthika-card event-card">
+    <h3 data-i18n="januaryCombinedTitle">Masa Shivaratri / Pradosha Vratham – Rudrabhishekam &amp; Nandi Abhishekam</h3>
     <img class="event-image" src="Images/poojas/sivabhi.png" alt="Masa Shivaratri and Pradosha Rudrabhishekam">
     <div class="card-content">
-      <h3 data-i18n="januaryCombinedTitle">Masa Shivaratri / Pradosha Vratham – Rudrabhishekam &amp; Nandi Abhishekam</h3>
       <p class="desc" data-i18n="januaryCombinedDescription">Rudrabhishekam for Pradosha Vratham and Masa Shivaratri, along with Nandi Abhishekam, will be performed together with your Gotra Nama Sankalpam at Ayodhya.</p>
       <p class="karthika-meta"><b data-i18n="dateLabel">Date:</b> 05/01/2027 | Ayodhya</p>
       <div class="karthika-options" role="radiogroup" aria-label="Select pooja category">
