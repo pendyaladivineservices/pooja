@@ -499,18 +499,9 @@ DIVINE SERVICES
 </div>
 
 <div class="menu">
-
-<a href="#poojas" data-i18n="navPoojas">
-Poojas
-</a>
-
-<a href="astrology.html" data-i18n="navAstrology">
-Astrology
-</a>
-<a href="products.html" data-i18n="navProducts">
-Products
-</a>
-
+<a href="index.html#poojas" class="active" aria-current="page" data-i18n="navPoojas">Poojas</a>
+<a href="astrology.html" data-i18n="navAstrology">Astrology</a>
+<a href="products.html" data-i18n="navProducts">Products</a>
 </div>
 
 
@@ -2303,6 +2294,63 @@ header{padding:7px 9px;}
 .title-sub{font-size:14px;margin-top:2px;}
 .menu{padding:4px 5px;gap:3px;}
 .menu a{font-size:12px;padding:5px 6px;}
+}
+
+
+/* === Unified navigation: identical across all main pages === */
+.menu {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px 8px;
+  margin: 0;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.menu a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 32px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: #ff6600;
+  background: transparent;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color .18s ease, background-color .18s ease;
+}
+.menu a:hover,
+.menu a:focus-visible {
+  color: #ffffff;
+  background: #ff8a26;
+  outline: none;
+}
+.menu a.active,
+.menu a[aria-current="page"] {
+  color: #ffffff;
+  background: #ff6600;
+  box-shadow: 0 2px 5px rgba(255, 102, 0, 0.22);
+}
+@media (max-width: 600px) {
+  .menu {
+    justify-content: center;
+    gap: 3px;
+    padding: 4px 5px;
+  }
+  .menu a {
+    min-height: 29px;
+    padding: 5px 6px;
+    font-size: 12px;
+  }
 }
 
 </style>
