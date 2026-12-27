@@ -495,6 +495,89 @@ header{padding:9px 12px;}
   }
 }
 
+
+/* === Shared toolbar sizing: match Poojas and Astrology exactly === */
+.top-contact-toolbar {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 10px !important;
+    min-height: 42px !important;
+    padding: 5px 14px !important;
+    box-sizing: border-box !important;
+}
+
+.top-contact-toolbar .language-switcher {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 5px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+.top-contact-toolbar .language-switcher button {
+    padding: 5px 11px !important;
+    font-size: 12px !important;
+}
+
+.top-contact-toolbar .divine-social-links {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    margin: 0 !important;
+}
+
+.top-contact-toolbar .divine-social-icon {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    flex: 0 0 32px !important;
+    border-radius: 50% !important;
+}
+
+.top-contact-toolbar .divine-social-icon svg {
+    display: block !important;
+    width: 20px !important;
+    height: 20px !important;
+}
+
+@media (max-width: 600px) {
+    .top-contact-toolbar {
+        gap: 6px !important;
+        min-height: 38px !important;
+        padding: 5px 9px !important;
+    }
+
+    .top-contact-toolbar .language-switcher {
+        gap: 5px !important;
+    }
+
+    .top-contact-toolbar .language-switcher button {
+        padding: 4px 9px !important;
+        font-size: 11px !important;
+    }
+
+    .top-contact-toolbar .divine-social-links {
+        gap: 7px !important;
+    }
+
+    .top-contact-toolbar .divine-social-icon {
+        width: 29px !important;
+        height: 29px !important;
+        flex-basis: 29px !important;
+    }
+
+    .top-contact-toolbar .divine-social-icon svg {
+        width: 18px !important;
+        height: 18px !important;
+    }
+}
+
 </style>
 </head>
 
